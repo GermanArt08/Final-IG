@@ -1,6 +1,64 @@
 * {
     box-sizing: border-box;
 }
+
+.site-header {
+  background-color: #fff;
+  z-index: 1030;
+  transition: box-shadow 0.25s ease;
+}
+
+.site-navbar {
+  padding-block: 0.5rem;
+  transition: padding 0.25s ease;
+}
+
+.site-navbar .navbar-brand img {
+  display: block;
+  height: 85px;
+  width: auto;
+  transition: height 0.25s ease;
+}
+
+.site-navbar .nav-link {
+  transition: padding 0.25s ease;
+}
+
+.site-header.is-compact {
+  box-shadow: 0 0.25rem 0.75rem rgb(0 0 0 / 12%);
+}
+
+.site-header.is-compact .site-navbar {
+  padding-block: 0.15rem;
+}
+
+.site-header.is-compact .navbar-brand img {
+  height: 56px;
+}
+
+.site-header.is-compact .nav-link {
+  padding-block: 0.35rem;
+}
+section [class^="container"] {
+    padding: 4rem 2rem;
+  }
+@media screen and (min-width: 1024px) {
+  section [class^="container"] {
+    padding: 4rem;
+  }
+  nav [class^="container"] {
+    padding: 0 4rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .site-header,
+  .site-navbar,
+  .site-navbar .navbar-brand img,
+  .site-navbar .nav-link {
+    transition: none;
+  }
+}
+
 .lato-regular {
   font-family: "Lato", sans-serif;
   font-weight: 400;
@@ -34,4 +92,8 @@
   font-family: "Mukta Vaani", sans-serif;
   font-weight: 500;
   font-style: normal;
+}
+
+footer .list-unstyled li + li {
+  margin-top: 0.5rem;
 }
