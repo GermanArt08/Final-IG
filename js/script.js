@@ -2,7 +2,10 @@ const siteHeader = document.querySelector(".site-header");
 
 if (siteHeader) {
   const updateHeaderSize = () => {
-    siteHeader.classList.toggle("is-compact", window.scrollY > 64);
+    const isCompact = siteHeader.classList.contains("is-compact");
+    const threshold = isCompact ? 28 : 72;
+
+    siteHeader.classList.toggle("is-compact", window.scrollY > threshold);
   };
 
   window.addEventListener("scroll", updateHeaderSize, { passive: true });
