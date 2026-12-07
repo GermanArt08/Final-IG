@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Productos</title>
-
+    <link rel="icon" type="image/png" href="../img/favicon.png">
     <!--FUENTES-->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -71,9 +71,51 @@
   </header>
 
   <main class="container mb-5 mukta-vaani-light">
-    <h1 class="lato-bold d-flex justify-content-center">Inicio</h1>
-    <section></section>
-    <section></section>
+    <h1 class="lato-bold text-center my-4">Shop</h1>
+
+    <!-- Selector de marca. "Ambos" muestra el catálogo combinado. -->
+    <div class="btn-group mb-4" role="group" aria-label="Filtrar por marca">
+      <button type="button" class="btn btn-outline-dark" data-marca="german-art">
+        German Art
+      </button>
+      <button type="button" class="btn btn-outline-dark" data-marca="mini-arte">
+        Mini Arte
+      </button>
+      <button type="button" class="btn btn-outline-dark active"
+              data-marca="todos" aria-pressed="true">
+        Ambos
+      </button>
+    </div>
+
+    <!-- Los filtros se combinan entre sí: banda, categoría y búsqueda. -->
+    <div class="row g-3 mb-4">
+      <div class="col-12 col-md-4">
+        <label for="filtro-banda" class="form-label">Banda o artista</label>
+        <select id="filtro-banda" class="form-select">
+          <option value="todas">Todas las bandas</option>
+        </select>
+      </div>
+
+      <div class="col-12 col-md-4">
+        <label for="filtro-categoria" class="form-label">Productos</label>
+        <select id="filtro-categoria" class="form-select">
+          <option value="todos">Todos</option>
+          <option value="mas-vendidos">Más vendidos</option>
+        </select>
+      </div>
+
+      <div class="col-12 col-md-4">
+        <label for="buscar-producto" class="form-label">Buscar</label>
+        <input id="buscar-producto" class="form-control" type="search"
+              placeholder="Nombre del cuadro o banda">
+      </div>
+    </div>
+
+    <!-- JavaScript inserta las tarjetas dentro de esta grilla. -->
+    <div id="productos" class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-4"></div>
+
+    <!-- Anuncia cuántos resultados hay o si ocurrió un problema. -->
+    <p id="estado-productos" class="mt-4" aria-live="polite"></p>
   </main>
   <footer class="text-light py-5">
   <div class="container px-4">

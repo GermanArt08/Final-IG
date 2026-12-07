@@ -1,0 +1,604 @@
+[
+  {
+    "id": "GA-001",
+    "marca": "german-art",
+    "nombre": "Yellow Submarine",
+    "banda": "The Beatles",
+    "anio": 1969,
+    "precio": 26000,
+    "imagenes": [
+      "../img/cuadros/german-art/ga-001-foto-1.jpg",
+      "../img/cuadros/german-art/ga-001-foto-2.jpg"
+    ],
+    "categoria": "Más vendido",
+    "activo": "Sí"
+  },
+  {
+    "id": "GA-002",
+    "marca": "german-art",
+    "nombre": "Animals",
+    "banda": "Pink Floyd",
+    "anio": 1977,
+    "precio": 26000,
+    "imagenes": [
+      "../img/cuadros/german-art/ga-002-foto-1.jpg",
+      "../img/cuadros/german-art/ga-002-foto-2.jpg"
+    ],
+    "categoria": "Más vendido",
+    "activo": "Sí"
+  },
+  {
+    "id": "GA-003",
+    "marca": "german-art",
+    "nombre": "Killers",
+    "banda": "Iron Maiden",
+    "anio": 1981,
+    "precio": 26000,
+    "imagenes": [
+      "../img/cuadros/german-art/ga-003-foto-1.jpg",
+      "../img/cuadros/german-art/ga-003-foto-2.jpg"
+    ],
+    "categoria": "Más vendido",
+    "activo": "Sí"
+  },
+  {
+    "id": "GA-004",
+    "marca": "german-art",
+    "nombre": "Dark Side of the Moon",
+    "banda": "Pink Floyd",
+    "anio": 1973,
+    "precio": 29000,
+    "imagenes": [
+      "../img/cuadros/german-art/ga-004-foto-1.jpg",
+      "../img/cuadros/german-art/ga-004-foto-2.jpg"
+    ],
+    "categoria": "Más vendido",
+    "activo": "Sí"
+  },
+  {
+    "id": "GA-005",
+    "marca": "german-art",
+    "nombre": "Queen Argentina",
+    "banda": "Queen",
+    "anio": 1981,
+    "precio": 26000,
+    "imagenes": [
+      "../img/cuadros/german-art/ga-005-foto-1.jpg",
+      "../img/cuadros/german-art/ga-005-foto-2.jpg"
+    ],
+    "categoria": "",
+    "activo": "Sí"
+  },
+  {
+    "id": "GA-006",
+    "marca": "german-art",
+    "nombre": "Master of Puppets",
+    "banda": "Metallica",
+    "anio": 1986,
+    "precio": 29000,
+    "imagenes": [
+      "../img/cuadros/german-art/ga-006-foto-1.jpg",
+      "../img/cuadros/german-art/ga-006-foto-2.jpg"
+    ],
+    "categoria": "",
+    "activo": "Sí"
+  },
+  {
+    "id": "GA-007",
+    "marca": "german-art",
+    "nombre": "The Division Bell",
+    "banda": "Pink Floyd",
+    "anio": 1994,
+    "precio": 29000,
+    "imagenes": [
+      "../img/cuadros/german-art/ga-007-foto-1.jpg",
+      "../img/cuadros/german-art/ga-007-foto-2.jpg"
+    ],
+    "categoria": "Más vendido",
+    "activo": "Sí"
+  },
+  {
+    "id": "GA-008",
+    "marca": "german-art",
+    "nombre": "The Very Best of Van Halen",
+    "banda": "Van Halen",
+    "anio": 2015,
+    "precio": 26000,
+    "imagenes": [
+      "../img/cuadros/german-art/ga-008-foto-1.jpg",
+      "../img/cuadros/german-art/ga-008-foto-2.jpg"
+    ],
+    "categoria": "",
+    "activo": "Sí"
+  },
+  {
+    "id": "GA-009",
+    "marca": "german-art",
+    "nombre": "Demon Days",
+    "banda": "Gorillaz",
+    "anio": 2005,
+    "precio": 29000,
+    "imagenes": [
+      "../img/cuadros/german-art/ga-009-foto-1.jpg",
+      "../img/cuadros/german-art/ga-009-foto-2.jpg"
+    ],
+    "categoria": "Más vendido",
+    "activo": "Sí"
+  },
+  {
+    "id": "GA-010",
+    "marca": "german-art",
+    "nombre": "Random Access Memories",
+    "banda": "Daft Punk",
+    "anio": 2013,
+    "precio": 31000,
+    "imagenes": [
+      "../img/cuadros/german-art/ga-010-foto-1.jpg",
+      "../img/cuadros/german-art/ga-010-foto-2.jpg"
+    ],
+    "categoria": "Más vendido",
+    "activo": "Sí"
+  },
+  {
+    "id": "GA-011",
+    "marca": "german-art",
+    "nombre": "Countdown to Extinction",
+    "banda": "Megadeth",
+    "anio": 1992,
+    "precio": 26000,
+    "imagenes": [
+      "../img/cuadros/german-art/ga-011-foto-1.jpg",
+      "../img/cuadros/german-art/ga-011-foto-2.jpg"
+    ],
+    "categoria": "",
+    "activo": "Sí"
+  },
+  {
+    "id": "GA-012",
+    "marca": "german-art",
+    "nombre": "Aces High",
+    "banda": "Iron Maiden",
+    "anio": 1984,
+    "precio": 26000,
+    "imagenes": [
+      "../img/cuadros/german-art/ga-012-foto-1.jpg",
+      "../img/cuadros/german-art/ga-012-foto-2.jpg"
+    ],
+    "categoria": "",
+    "activo": "Sí"
+  },
+  {
+    "id": "GA-013",
+    "marca": "german-art",
+    "nombre": "Highway to Hell",
+    "banda": "AC/DC",
+    "anio": 1979,
+    "precio": 26000,
+    "imagenes": [
+      "../img/cuadros/german-art/ga-013-foto-1.jpg",
+      "../img/cuadros/german-art/ga-013-foto-2.jpg"
+    ],
+    "categoria": "",
+    "activo": "Sí"
+  },
+  {
+    "id": "GA-014",
+    "marca": "german-art",
+    "nombre": "Ride the Lightning",
+    "banda": "Metallica",
+    "anio": 1984,
+    "precio": 29000,
+    "imagenes": [
+      "../img/cuadros/german-art/ga-014-foto-1.jpg",
+      "../img/cuadros/german-art/ga-014-foto-2.jpg"
+    ],
+    "categoria": "Más vendido",
+    "activo": "Sí"
+  },
+  {
+    "id": "GA-015",
+    "marca": "german-art",
+    "nombre": "Soda Stereo",
+    "banda": "Soda Stereo",
+    "anio": 1984,
+    "precio": 26000,
+    "imagenes": [
+      "../img/cuadros/german-art/ga-015-foto-1.jpg",
+      "../img/cuadros/german-art/ga-015-foto-2.jpg"
+    ],
+    "categoria": "Más vendido",
+    "activo": "Sí"
+  },
+  {
+    "id": "GA-016",
+    "marca": "german-art",
+    "nombre": "Wish You Were Here",
+    "banda": "Pink Floyd",
+    "anio": 1975,
+    "precio": 26000,
+    "imagenes": [
+      "../img/cuadros/german-art/ga-016-foto-1.jpg",
+      "../img/cuadros/german-art/ga-016-foto-2.jpg"
+    ],
+    "categoria": "",
+    "activo": "Sí"
+  },
+  {
+    "id": "GA-017",
+    "marca": "german-art",
+    "nombre": "Blizzard of Oz",
+    "banda": "Ozzy Osbourne",
+    "anio": 1980,
+    "precio": 26000,
+    "imagenes": [
+      "../img/cuadros/german-art/ga-017-foto-1.jpg",
+      "../img/cuadros/german-art/ga-017-foto-2.jpg"
+    ],
+    "categoria": "",
+    "activo": "Sí"
+  },
+  {
+    "id": "GA-018",
+    "marca": "german-art",
+    "nombre": "Doble Vida",
+    "banda": "Soda Stereo",
+    "anio": 1988,
+    "precio": 29000,
+    "imagenes": [
+      "../img/cuadros/german-art/ga-018-foto-1.jpg",
+      "../img/cuadros/german-art/ga-018-foto-2.jpg"
+    ],
+    "categoria": "Más vendido",
+    "activo": "Sí"
+  },
+  {
+    "id": "GA-019",
+    "marca": "german-art",
+    "nombre": "Peace Sells",
+    "banda": "Megadeth",
+    "anio": 1986,
+    "precio": 26000,
+    "imagenes": [
+      "../img/cuadros/german-art/ga-019-foto-1.jpg",
+      "../img/cuadros/german-art/ga-019-foto-2.jpg"
+    ],
+    "categoria": "",
+    "activo": "Sí"
+  },
+  {
+    "id": "GA-020",
+    "marca": "german-art",
+    "nombre": "Rust in Peace",
+    "banda": "Megadeth",
+    "anio": 1990,
+    "precio": 26000,
+    "imagenes": [
+      "../img/cuadros/german-art/ga-020-foto-1.jpg",
+      "../img/cuadros/german-art/ga-020-foto-2.jpg"
+    ],
+    "categoria": "",
+    "activo": "Sí"
+  },
+  {
+    "id": "GA-021",
+    "marca": "german-art",
+    "nombre": "Abbey Road",
+    "banda": "The Beatles",
+    "anio": 1969,
+    "precio": 29000,
+    "imagenes": [
+      "../img/cuadros/german-art/ga-021-foto-1.jpg",
+      "../img/cuadros/german-art/ga-021-foto-2.jpg"
+    ],
+    "categoria": "Más vendido",
+    "activo": "Sí"
+  },
+  {
+    "id": "GA-022",
+    "marca": "german-art",
+    "nombre": "Oktubre",
+    "banda": "Patricio Rey y sus Redonditos de Ricota",
+    "anio": 1986,
+    "precio": 29000,
+    "imagenes": [
+      "../img/cuadros/german-art/ga-022-foto-1.jpg",
+      "../img/cuadros/german-art/ga-022-foto-2.jpg"
+    ],
+    "categoria": "Más vendido",
+    "activo": "Sí"
+  },
+  {
+    "id": "GA-023",
+    "marca": "german-art",
+    "nombre": "Reggatta de Blanc",
+    "banda": "The Police",
+    "anio": 1979,
+    "precio": 26000,
+    "imagenes": [
+      "../img/cuadros/german-art/ga-023-foto-1.jpg",
+      "../img/cuadros/german-art/ga-023-foto-2.jpg"
+    ],
+    "categoria": "",
+    "activo": "Sí"
+  },
+  {
+    "id": "GA-024",
+    "marca": "german-art",
+    "nombre": "Clics Modernos",
+    "banda": "Charly García",
+    "anio": 1983,
+    "precio": 26000,
+    "imagenes": [
+      "../img/cuadros/german-art/ga-024-foto-1.jpg",
+      "../img/cuadros/german-art/ga-024-foto-2.jpg"
+    ],
+    "categoria": "Más vendido",
+    "activo": "Sí"
+  },
+  {
+    "id": "GA-025",
+    "marca": "german-art",
+    "nombre": "Outlandos d'Amour",
+    "banda": "The Police",
+    "anio": 1978,
+    "precio": 26000,
+    "imagenes": [
+      "../img/cuadros/german-art/ga-025-foto-1.jpg",
+      "../img/cuadros/german-art/ga-025-foto-2.jpg"
+    ],
+    "categoria": "",
+    "activo": "Sí"
+  },
+  {
+    "id": "GA-026",
+    "marca": "german-art",
+    "nombre": "Momo Sampler",
+    "banda": "Patricio Rey y sus Redonditos de Ricota",
+    "anio": 2000,
+    "precio": 29000,
+    "imagenes": [
+      "../img/cuadros/german-art/ga-026-foto-1.jpg",
+      "../img/cuadros/german-art/ga-026-foto-2.jpg"
+    ],
+    "categoria": "",
+    "activo": "Sí"
+  },
+  {
+    "id": "GA-027",
+    "marca": "german-art",
+    "nombre": "Nada Personal",
+    "banda": "Soda Stereo",
+    "anio": 1985,
+    "precio": 26000,
+    "imagenes": [
+      "../img/cuadros/german-art/ga-027-foto-1.jpg",
+      "../img/cuadros/german-art/ga-027-foto-2.jpg"
+    ],
+    "categoria": "Más vendido",
+    "activo": "Sí"
+  },
+  {
+    "id": "GA-028",
+    "marca": "german-art",
+    "nombre": "The Wall",
+    "banda": "Pink Floyd",
+    "anio": 1979,
+    "precio": 29000,
+    "imagenes": [
+      "../img/cuadros/german-art/ga-028-foto-1.jpg",
+      "../img/cuadros/german-art/ga-028-foto-2.jpg"
+    ],
+    "categoria": "Más vendido",
+    "activo": "Sí"
+  },
+  {
+    "id": "GA-029",
+    "marca": "german-art",
+    "nombre": "The Wall martillos",
+    "banda": "Pink Floyd",
+    "anio": 1979,
+    "precio": 26000,
+    "imagenes": [
+      "../img/cuadros/german-art/ga-029-foto-1.jpg",
+      "../img/cuadros/german-art/ga-029-foto-2.jpg"
+    ],
+    "categoria": "",
+    "activo": "Sí"
+  },
+  {
+    "id": "GA-030",
+    "marca": "german-art",
+    "nombre": "With the beatles",
+    "banda": "The Beatles",
+    "anio": 1963,
+    "precio": 29000,
+    "imagenes": [
+      "../img/cuadros/german-art/ga-030-foto-1.jpg",
+      "../img/cuadros/german-art/ga-030-foto-2.jpg"
+    ],
+    "categoria": "",
+    "activo": "Sí"
+  },
+  {
+    "id": "GA-031",
+    "marca": "german-art",
+    "nombre": "Let it be",
+    "banda": "The Beatles",
+    "anio": 1970,
+    "precio": 29000,
+    "imagenes": [
+      "../img/cuadros/german-art/ga-031-foto-1.jpg",
+      "../img/cuadros/german-art/ga-031-foto-2.jpg"
+    ],
+    "categoria": "",
+    "activo": "Sí"
+  },
+  {
+    "id": "GA-032",
+    "marca": "german-art",
+    "nombre": "Beatles cartoon",
+    "banda": "The Beatles",
+    "anio": 0,
+    "precio": 29000,
+    "imagenes": [
+      "../img/cuadros/german-art/ga-032-foto-1.jpg",
+      "../img/cuadros/german-art/ga-032-foto-2.jpg"
+    ],
+    "categoria": "",
+    "activo": "Sí"
+  },
+  {
+    "id": "GA-033",
+    "marca": "german-art",
+    "nombre": "Eliminator",
+    "banda": "ZZ-Top",
+    "anio": 1983,
+    "precio": 26000,
+    "imagenes": [
+      "../img/cuadros/german-art/ga-033-foto-1.jpg",
+      "../img/cuadros/german-art/ga-033-foto-2.jpg"
+    ],
+    "categoria": "",
+    "activo": "Sí"
+  },
+  {
+    "id": "GA-034",
+    "marca": "german-art",
+    "nombre": "Artaud",
+    "banda": "Pescado Rabioso",
+    "anio": 1973,
+    "precio": 29000,
+    "imagenes": [
+      "../img/cuadros/german-art/ga-034-foto-1.jpg",
+      "../img/cuadros/german-art/ga-034-foto-2.jpg"
+    ],
+    "categoria": "",
+    "activo": "Sí"
+  },
+  {
+    "id": "GA-035",
+    "marca": "german-art",
+    "nombre": "Jurassic",
+    "banda": 0,
+    "anio": 0,
+    "precio": 26000,
+    "imagenes": [
+      "../img/cuadros/german-art/ga-035-foto-1.jpg",
+      "../img/cuadros/german-art/ga-035-foto-2.jpg"
+    ],
+    "categoria": "",
+    "activo": "Sí"
+  },
+  {
+    "id": "GA-036",
+    "marca": "german-art",
+    "nombre": "Simpson",
+    "banda": 0,
+    "anio": 0,
+    "precio": 26000,
+    "imagenes": [
+      "../img/cuadros/german-art/ga-036-foto-1.jpg",
+      "../img/cuadros/german-art/ga-036-foto-2.jpg"
+    ],
+    "categoria": "Más vendido",
+    "activo": "Sí"
+  },
+  {
+    "id": "GA-037",
+    "marca": "german-art",
+    "nombre": "Rick y Morty",
+    "banda": 0,
+    "anio": 0,
+    "precio": 26000,
+    "imagenes": [
+      "../img/cuadros/german-art/ga-037-foto-1.jpg",
+      "../img/cuadros/german-art/ga-037-foto-2.jpg"
+    ],
+    "categoria": "",
+    "activo": "Sí"
+  },
+  {
+    "id": "GA-038",
+    "marca": "german-art",
+    "nombre": "South Park",
+    "banda": 0,
+    "anio": 0,
+    "precio": 26000,
+    "imagenes": [
+      "../img/cuadros/german-art/ga-038-foto-1.jpg",
+      "../img/cuadros/german-art/ga-038-foto-2.jpg"
+    ],
+    "categoria": "",
+    "activo": "Sí"
+  },
+  {
+    "id": "GA-039",
+    "marca": "german-art",
+    "nombre": "Family Guy",
+    "banda": 0,
+    "anio": 0,
+    "precio": 26000,
+    "imagenes": [
+      "../img/cuadros/german-art/ga-039-foto-1.jpg",
+      "../img/cuadros/german-art/ga-039-foto-2.jpg"
+    ],
+    "categoria": "",
+    "activo": "Sí"
+  },
+  {
+    "id": "GA-040",
+    "marca": "german-art",
+    "nombre": "Volver al futuro 1",
+    "banda": 0,
+    "anio": 1985,
+    "precio": 29000,
+    "imagenes": [
+      "../img/cuadros/german-art/ga-040-foto-1.jpg",
+      "../img/cuadros/german-art/ga-040-foto-2.jpg"
+    ],
+    "categoria": "Más vendido",
+    "activo": "Sí"
+  },
+  {
+    "id": "GA-041",
+    "marca": "german-art",
+    "nombre": "Volver al futuro 2",
+    "banda": 0,
+    "anio": 1989,
+    "precio": 29000,
+    "imagenes": [
+      "../img/cuadros/german-art/ga-041-foto-1.jpg",
+      "../img/cuadros/german-art/ga-041-foto-2.jpg"
+    ],
+    "categoria": "",
+    "activo": "Sí"
+  },
+  {
+    "id": "GA-042",
+    "marca": "german-art",
+    "nombre": "Volver al futuro 3",
+    "banda": 0,
+    "anio": 1990,
+    "precio": 31000,
+    "imagenes": [
+      "../img/cuadros/german-art/ga-042-foto-1.jpg",
+      "../img/cuadros/german-art/ga-042-foto-2.jpg"
+    ],
+    "categoria": "Más vendido",
+    "activo": "Sí"
+  },
+  {
+    "id": "GA-043",
+    "marca": "german-art",
+    "nombre": "Pedido El Mató a un policia",
+    "banda": 0,
+    "anio": 0,
+    "precio": 26000,
+    "imagenes": [
+      "../img/cuadros/german-art/ga-043-foto-1.jpg",
+      "../img/cuadros/german-art/ga-043-foto-2.jpg"
+    ],
+    "categoria": "",
+    "activo": "Sí"
+  }
+]

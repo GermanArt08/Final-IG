@@ -144,3 +144,14 @@ footer .list-unstyled li + li {
 footer {
   background-color: var(--bordo);
 }
+/* Mantiene el mismo espacio para la foto en todas las tarjetas. */
+.product-image,
+.product-placeholder {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+}
+
+/* Recorta las fotos para llenar el espacio sin estirarlas. */
+.product-image {
+  object-fit: cover;
+}
