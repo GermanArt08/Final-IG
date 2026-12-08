@@ -71,51 +71,73 @@
   </header>
 
   <main class="container mb-5 mukta-vaani-light">
-    <h1 class="lato-bold text-center my-4">Shop</h1>
+    <h1 class="lato-bold text-center my-4">Productos</h1>
 
-    <!-- Selector de marca. "Ambos" muestra el catálogo combinado. -->
-    <div class="btn-group mb-4" role="group" aria-label="Filtrar por marca">
-      <button type="button" class="btn btn-outline-dark" data-marca="german-art">
-        German Art
-      </button>
-      <button type="button" class="btn btn-outline-dark" data-marca="mini-arte">
-        Mini Arte
-      </button>
-      <button type="button" class="btn btn-outline-dark active"
-              data-marca="todos" aria-pressed="true">
-        Ambos
+    <!-- Marca y acceso al artículo informativo -->
+    <div class="d-flex flex-wrap align-items-center justify-content-between gap-3 mb-4">
+      <div class="btn-group" role="group" aria-label="Filtrar por marca">
+        <button type="button" class="btn btn-outline-dark" data-marca="german-art"
+                aria-pressed="false">
+          German Art
+        </button>
+        <button type="button" class="btn btn-outline-dark" data-marca="mini-arte"
+                aria-pressed="false">
+          MiniArte
+        </button>
+        <button type="button" class="btn btn-outline-dark active" data-marca="todos"
+                aria-pressed="true">
+          Ambos
+        </button>
+      </div>
+
+      <!-- Abre el modal con información sobre la tienda -->
+      <button type="button" class="btn btn-outline-dark"
+              data-bs-toggle="modal" data-bs-target="#modalAcercaDe">
+        Acerca de
       </button>
     </div>
 
-    <!-- Los filtros se combinan entre sí: banda, categoría y búsqueda. -->
-    <div class="row g-3 mb-4">
-      <div class="col-12 col-md-4">
-        <label for="filtro-banda" class="form-label">Banda o artista</label>
-        <select id="filtro-banda" class="form-select">
-          <option value="todas">Todas las bandas</option>
-        </select>
-      </div>
+    <!-- JavaScript agregará aquí los botones de categorías y bandas -->
+    <nav id="categorias-productos" class="shop-categories mb-4"
+        aria-label="Filtrar productos">
+    </nav>
 
-      <div class="col-12 col-md-4">
-        <label for="filtro-categoria" class="form-label">Productos</label>
-        <select id="filtro-categoria" class="form-select">
-          <option value="todos">Todos</option>
-          <option value="mas-vendidos">Más vendidos</option>
-        </select>
-      </div>
-
-      <div class="col-12 col-md-4">
+    <!-- Búsqueda -->
+    <div class="row mb-4">
+      <div class="col-12 col-md-6 col-lg-4 ms-md-auto">
         <label for="buscar-producto" class="form-label">Buscar</label>
         <input id="buscar-producto" class="form-control" type="search"
               placeholder="Nombre del cuadro o banda">
       </div>
     </div>
 
-    <!-- JavaScript inserta las tarjetas dentro de esta grilla. -->
-    <div id="productos" class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-4"></div>
+    <!-- JavaScript inserta las tarjetas en esta grilla -->
+    <div id="productos" class="row row-cols-2 row-cols-md-3 g-4"></div>
 
-    <!-- Anuncia cuántos resultados hay o si ocurrió un problema. -->
-    <p id="estado-productos" class="mt-4" aria-live="polite"></p>
+    <!-- Resultados y controles de páginas -->
+    <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mt-4">
+      <p id="estado-productos" class="mb-0" aria-live="polite"></p>
+      <nav aria-label="Páginas de productos">
+        <ul id="paginacion" class="pagination mb-0"></ul>
+      </nav>
+    </div>
+
+    <!-- Modal -->
+    <div class="modal fade" id="modalAcercaDe" tabindex="-1"
+        aria-labelledby="tituloAcercaDe" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <article class="modal-content">
+          <div class="modal-header">
+            <h2 class="modal-title fs-5" id="tituloAcercaDe">Acerca de</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="modal"
+                    aria-label="Cerrar"></button>
+          </div>
+          <div class="modal-body">
+            <p>Acá podés agregar información sobre German Art y MiniArte.</p>
+          </div>
+        </article>
+      </div>
+    </div>
   </main>
   <footer class="text-light py-5">
   <div class="container px-4">
@@ -151,7 +173,8 @@
         </div>   
   </footer>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js"></script>  
+    <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js"></script>
+    <script src="../js/script.js"></script>  
     <script src="../js/shop.js"></script>
 </body>
 </html>
