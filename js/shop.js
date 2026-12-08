@@ -11,6 +11,12 @@ const estado = document.querySelector("#estado-productos");
 const categorias = document.querySelector("#categorias-productos");
 const paginacion = document.querySelector("#paginacion");
 const campoBusqueda = document.querySelector("#buscar-producto");
+const modalDetalle = document.querySelector("#modalDetalleProducto");
+const detalleCarrusel = document.querySelector("#detalleCarrusel");
+const detalleImagenes = document.querySelector("#detalleImagenes");
+
+// Número internacional sin +, espacios ni guiones.
+const numeroWhatsApp = "5491153856084";
 
 // Normaliza el texto para comparar categorías ignorando tildes y mayúsculas.
 function normalizar(texto = "") {
@@ -93,22 +99,59 @@ function crearBotonesCategorias() {
   });
 }
 
-// Elige una ruta existente antes de asignarla a la imagen.
-// Si falta la foto, conserva la imagen alternativa sin crear un elemento roto.
-async function usarImagenDisponible(imagen, rutas) {
-  for (const ruta of rutas) {
-    try {
-      const respuesta = await fetch(ruta, { method: "HEAD" });
-      if (respuesta.ok) {
-        imagen.src = ruta;
-        return;
-      }
-    } catch {
-      // Si una foto no se puede comprobar, continúa con la siguiente.
-    }
-  }
+// Crea una imagen con reemplazo local si el archivo se quitó después de exportar.
+function crearImagen(ruta, textoAlternativo, clases = "") {
+  const imagen = document.createElement("img");
+  imagen.src = ruta || rutaImagenAlternativa;
+  imagen.alt = textoAlternativo;
+  imagen.className = clases;
+  imagen.onerror = () => {
+    imagen.onerror = null;
+    imagen.src = rutaImagenAlternativa;
+  };
+  return imagen;
+}
 
-  imagen.src = rutaImagenAlternativa;
+// Llena y abre la ficha con el carrusel de frente y lateral.
+function abrirDetalle(producto) {
+  const rutas = Array.isArray(producto.imagenes)
+    ? producto.imagenes.filter(Boolean)
+    : [];
+  const rutasParaMostrar = rutas.length ? rutas : [rutaImagenAlternativa];
+
+  document.querySelector("#detalleNombre").textContent = producto.nombre || "Producto";
+  document.querySelector("#detalleBanda").textContent = producto.banda || "";
+  document.querySelector("#detallePrecio").textContent =
+    producto.precio !== null && producto.precio !== ""
+      ? new Intl.NumberFormat("es-AR", {
+          style: "currency",
+          currency: "ARS",
+          maximumFractionDigits: 0
+        }).format(Number(producto.precio))
+      : "Consultar precio";
+
+  // Enlace a un chat directo con un mensaje que incluye el producto.
+  const enlaceWhatsapp = document.querySelector("#detalleWhatsapp");
+  const mensaje = `Hola, me interesa el cuadro ${producto.nombre || ""}.`;
+  enlaceWhatsapp.href = `https://wa.me/${numeroWhatsApp}?text=${encodeURIComponent(mensaje)}`;
+
+  detalleImagenes.replaceChildren();
+  rutasParaMostrar.forEach((ruta, indice) => {
+    const elemento = document.createElement("div");
+    elemento.className = `carousel-item${indice === 0 ? " active" : ""}`;
+    const alt = indice === 0
+      ? `Vista frontal de ${producto.nombre || "producto"}`
+      : `Vista lateral de ${producto.nombre || "producto"}`;
+    elemento.append(crearImagen(ruta, alt, "product-detail-image d-block w-100"));
+    detalleImagenes.append(elemento);
+  });
+
+  // Oculta las flechas si solo hay una foto disponible.
+  detalleCarrusel.querySelectorAll(".carousel-control-prev, .carousel-control-next")
+    .forEach(control => control.classList.toggle("d-none", rutasParaMostrar.length < 2));
+
+  bootstrap.Carousel.getOrCreateInstance(detalleCarrusel).to(0);
+  bootstrap.Modal.getOrCreateInstance(modalDetalle).show();
 }
 
 // Construye una tarjeta de producto.
@@ -119,18 +162,20 @@ function crearTarjeta(producto) {
   const tarjeta = document.createElement("article");
   tarjeta.className = "card h-100";
 
-  const imagen = document.createElement("img");
-  imagen.className = "product-image card-img-top";
-  imagen.alt = producto.nombre || "Producto";
-  imagen.loading = "lazy";
-
-  // El JSON del catálogo guarda las dos rutas dentro de "imagenes".
+  // El JSON contiene hasta dos rutas dentro de "imagenes".
   const rutas = Array.isArray(producto.imagenes)
     ? producto.imagenes.filter(Boolean)
     : [];
-
-  usarImagenDisponible(imagen, rutas);
-  tarjeta.append(imagen);
+  const botonImagen = document.createElement("button");
+  botonImagen.type = "button";
+  botonImagen.className = "product-image-button p-0 border-0 w-100";
+  botonImagen.setAttribute("aria-label", `Ver detalles de ${producto.nombre || "producto"}`);
+  const imagen = crearImagen(rutas[0] || rutaImagenAlternativa,
+    `Ver ${producto.nombre || "producto"}`, "product-image card-img-top");
+  imagen.loading = "lazy";
+  botonImagen.append(imagen);
+  botonImagen.addEventListener("click", () => abrirDetalle(producto));
+  tarjeta.append(botonImagen);
 
   const cuerpo = document.createElement("div");
   cuerpo.className = "card-body";

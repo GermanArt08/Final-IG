@@ -35,8 +35,7 @@
     "anio": 1981,
     "precio": 26000,
     "imagenes": [
-      "../img/cuadros/german-art/ga-003-foto-1.jpg",
-      "../img/cuadros/german-art/ga-003-foto-2.jpg"
+      "../img/cuadros/german-art/ga-003-foto-1.jpg"
     ],
     "categoria": "Más vendido",
     "activo": "Sí"
@@ -62,10 +61,7 @@
     "banda": "Queen",
     "anio": 1981,
     "precio": 26000,
-    "imagenes": [
-      "../img/cuadros/german-art/ga-005-foto-1.jpg",
-      "../img/cuadros/german-art/ga-005-foto-2.jpg"
-    ],
+    "imagenes": [],
     "categoria": "",
     "activo": "Sí"
   },
@@ -91,8 +87,7 @@
     "anio": 1994,
     "precio": 29000,
     "imagenes": [
-      "../img/cuadros/german-art/ga-007-foto-1.jpg",
-      "../img/cuadros/german-art/ga-007-foto-2.jpg"
+      "../img/cuadros/german-art/ga-007-foto-1.jpg"
     ],
     "categoria": "Más vendido",
     "activo": "Sí"
@@ -146,10 +141,7 @@
     "banda": "Megadeth",
     "anio": 1992,
     "precio": 26000,
-    "imagenes": [
-      "../img/cuadros/german-art/ga-011-foto-1.jpg",
-      "../img/cuadros/german-art/ga-011-foto-2.jpg"
-    ],
+    "imagenes": [],
     "categoria": "",
     "activo": "Sí"
   },
@@ -216,10 +208,7 @@
     "banda": "Pink Floyd",
     "anio": 1975,
     "precio": 26000,
-    "imagenes": [
-      "../img/cuadros/german-art/ga-016-foto-1.jpg",
-      "../img/cuadros/german-art/ga-016-foto-2.jpg"
-    ],
+    "imagenes": [],
     "categoria": "",
     "activo": "Sí"
   },
@@ -230,10 +219,7 @@
     "banda": "Ozzy Osbourne",
     "anio": 1980,
     "precio": 26000,
-    "imagenes": [
-      "../img/cuadros/german-art/ga-017-foto-1.jpg",
-      "../img/cuadros/german-art/ga-017-foto-2.jpg"
-    ],
+    "imagenes": [],
     "categoria": "",
     "activo": "Sí"
   },
@@ -314,10 +300,7 @@
     "banda": "The Police",
     "anio": 1979,
     "precio": 26000,
-    "imagenes": [
-      "../img/cuadros/german-art/ga-023-foto-1.jpg",
-      "../img/cuadros/german-art/ga-023-foto-2.jpg"
-    ],
+    "imagenes": [],
     "categoria": "",
     "activo": "Sí"
   },
@@ -370,10 +353,7 @@
     "banda": "Soda Stereo",
     "anio": 1985,
     "precio": 26000,
-    "imagenes": [
-      "../img/cuadros/german-art/ga-027-foto-1.jpg",
-      "../img/cuadros/german-art/ga-027-foto-2.jpg"
-    ],
+    "imagenes": [],
     "categoria": "Más vendido",
     "activo": "Sí"
   },
@@ -384,10 +364,7 @@
     "banda": "Pink Floyd",
     "anio": 1979,
     "precio": 29000,
-    "imagenes": [
-      "../img/cuadros/german-art/ga-028-foto-1.jpg",
-      "../img/cuadros/german-art/ga-028-foto-2.jpg"
-    ],
+    "imagenes": [],
     "categoria": "Más vendido",
     "activo": "Sí"
   },
@@ -398,10 +375,7 @@
     "banda": "Pink Floyd",
     "anio": 1979,
     "precio": 26000,
-    "imagenes": [
-      "../img/cuadros/german-art/ga-029-foto-1.jpg",
-      "../img/cuadros/german-art/ga-029-foto-2.jpg"
-    ],
+    "imagenes": [],
     "categoria": "",
     "activo": "Sí"
   },
@@ -412,10 +386,7 @@
     "banda": "The Beatles",
     "anio": 1963,
     "precio": 29000,
-    "imagenes": [
-      "../img/cuadros/german-art/ga-030-foto-1.jpg",
-      "../img/cuadros/german-art/ga-030-foto-2.jpg"
-    ],
+    "imagenes": [],
     "categoria": "",
     "activo": "Sí"
   },
@@ -426,10 +397,7 @@
     "banda": "The Beatles",
     "anio": 1970,
     "precio": 29000,
-    "imagenes": [
-      "../img/cuadros/german-art/ga-031-foto-1.jpg",
-      "../img/cuadros/german-art/ga-031-foto-2.jpg"
-    ],
+    "imagenes": [],
     "categoria": "",
     "activo": "Sí"
   },
@@ -440,10 +408,7 @@
     "banda": "The Beatles",
     "anio": 0,
     "precio": 29000,
-    "imagenes": [
-      "../img/cuadros/german-art/ga-032-foto-1.jpg",
-      "../img/cuadros/german-art/ga-032-foto-2.jpg"
-    ],
+    "imagenes": [],
     "categoria": "",
     "activo": "Sí"
   },
@@ -454,10 +419,7 @@
     "banda": "ZZ-Top",
     "anio": 1983,
     "precio": 26000,
-    "imagenes": [
-      "../img/cuadros/german-art/ga-033-foto-1.jpg",
-      "../img/cuadros/german-art/ga-033-foto-2.jpg"
-    ],
+    "imagenes": [],
     "categoria": "",
     "activo": "Sí"
   },
@@ -468,10 +430,7 @@
     "banda": "Pescado Rabioso",
     "anio": 1973,
     "precio": 29000,
-    "imagenes": [
-      "../img/cuadros/german-art/ga-034-foto-1.jpg",
-      "../img/cuadros/german-art/ga-034-foto-2.jpg"
-    ],
+    "imagenes": [],
     "categoria": "",
     "activo": "Sí"
   },
@@ -538,10 +497,7 @@
     "banda": 0,
     "anio": 0,
     "precio": 26000,
-    "imagenes": [
-      "../img/cuadros/german-art/ga-039-foto-1.jpg",
-      "../img/cuadros/german-art/ga-039-foto-2.jpg"
-    ],
+    "imagenes": [],
     "categoria": "",
     "activo": "Sí"
   },
@@ -594,10 +550,7 @@
     "banda": 0,
     "anio": 0,
     "precio": 26000,
-    "imagenes": [
-      "../img/cuadros/german-art/ga-043-foto-1.jpg",
-      "../img/cuadros/german-art/ga-043-foto-2.jpg"
-    ],
+    "imagenes": [],
     "categoria": "",
     "activo": "Sí"
   }

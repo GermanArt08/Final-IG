@@ -138,6 +138,57 @@
         </article>
       </div>
     </div>
+
+    <!-- Ficha del producto que se abre al tocar una foto. -->
+    <div class="modal fade" id="modalDetalleProducto" tabindex="-1"
+        aria-labelledby="detalleNombre" aria-hidden="true">
+      <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
+        <article class="modal-content">
+          <div class="modal-header">
+            <h2 class="modal-title fs-5" id="detalleNombre">Producto</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="modal"
+                    aria-label="Cerrar"></button>
+          </div>
+          <div class="modal-body p-0">
+            <div class="row g-0">
+              <!-- Imágenes grandes, a la izquierda en pantallas grandes. -->
+              <div class="col-12 col-lg-7 bg-dark d-flex align-items-center">
+                <div id="detalleCarrusel" class="carousel slide w-100"
+                    data-bs-interval="false">
+                  <div class="carousel-inner" id="detalleImagenes"></div>
+                  <button class="carousel-control-prev" type="button"
+                          data-bs-target="#detalleCarrusel" data-bs-slide="prev"
+                          aria-label="Foto anterior">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                  </button>
+                  <button class="carousel-control-next" type="button"
+                          data-bs-target="#detalleCarrusel" data-bs-slide="next"
+                          aria-label="Foto siguiente">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Información del producto y formas de consulta. -->
+              <div class="col-12 col-lg-5 p-4 p-lg-5">
+                <p id="detalleBanda" class="text-muted mb-2"></p>
+                <p id="detallePrecio" class="fs-4 fw-bold"></p>
+                <p>Cuadro para colgar o apoyar sobre una mesa.</p>
+                <p>Medidas: 14 × 14 × 2,5 cm.</p>
+                <hr>
+                <p>Por el momento no contamos con un sistema de compra directa en la página. Si te interesa este u otro producto, escribinos por WhatsApp o por correo.</p>
+                <div class="d-grid gap-2">
+                  <a id="detalleWhatsapp" class="btn btn-success" target="_blank"
+                     rel="noopener noreferrer">Consultar por WhatsApp</a>
+                  <a id="detalleContacto" class="btn btn-outline-dark"
+                     href="../contacto/index.html">Ir a contacto</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
   </main>
   <footer class="text-light py-5">
   <div class="container px-4">

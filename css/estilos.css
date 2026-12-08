@@ -159,6 +159,27 @@ footer {
   object-fit: cover;
 }
 
+/* La foto funciona como botón que abre la ficha del producto. */
+.product-image-button {
+  display: block;
+  cursor: zoom-in;
+  background: #f2f0ed;
+}
+
+.product-image-button:focus-visible {
+  outline: 3px solid var(--bordo);
+  outline-offset: 3px;
+  z-index: 1;
+}
+
+/* El carrusel de la ficha conserva una altura cómoda y recorta sin deformar. */
+.product-detail-image {
+  width: 100%;
+  height: min(70vh, 680px);
+  object-fit: contain;
+  background: #242424;
+}
+
 /* Limita el largo del modal y permite desplazarse si el texto crece. */
 #modalAcercaDe .modal-body {
   max-height: 70vh;

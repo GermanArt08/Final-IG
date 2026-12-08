@@ -18,17 +18,25 @@ const filas = XLSX.utils.sheet_to_json(hoja, { defval: "" });
 // Adapta las columnas de Excel al formato que consume la tienda.
 const productos = filas
   .filter((fila) => fila.id && String(fila.activo).toLowerCase() !== "no")
-  .map((fila) => ({
-    id: String(fila.id),
-    marca: fila.marca,
-    nombre: fila.nombre,
-    banda: fila.banda,
-    anio: fila.año,
-    precio: Number(fila.precio) || 0,
-    imagenes: [fila.imagen_1, fila.imagen_2].filter(Boolean),
-    categoria: fila.categoria,
-    activo: fila.activo,
-  }));
+  .map((fila) => {
+    // Conserva solo las rutas cuyo archivo existe. Las rutas de Excel son
+    // relativas a shop/index.html, por eso se resuelven desde la carpeta shop.
+    const imagenes = [fila.imagen_1, fila.imagen_2]
+      .filter(Boolean)
+      .filter((ruta) => fs.existsSync(path.resolve(__dirname, "shop", ruta)));
+
+    return {
+      id: String(fila.id),
+      marca: fila.marca,
+      nombre: fila.nombre,
+      banda: fila.banda,
+      anio: fila.año,
+      precio: Number(fila.precio) || 0,
+      imagenes,
+      categoria: fila.categoria,
+      activo: fila.activo,
+    };
+  });
 
 fs.writeFileSync(archivoJson, JSON.stringify(productos, null, 2), "utf8");
 
