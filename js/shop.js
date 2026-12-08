@@ -1,6 +1,6 @@
 let catalogo = [];
 let marcaElegida = "todos";
-let categoriaElegida = "__mas-vendidos";
+let categoriaElegida = "__todos";
 let paginaActual = 1;
 
 const productosPorPagina = 25;
@@ -47,7 +47,7 @@ async function cargarCatalogo() {
 
     catalogo = await respuesta.json();
 
-    // Al inicio se muestran más vendidos; las categorías aparecen como botones.
+    // Al inicio se muestran todos los productos.
     crearBotonesCategorias();
     mostrarProductos();
   } catch (error) {
@@ -71,15 +71,16 @@ function crearBotonesCategorias() {
     ...bandas.map(banda => ({ texto: banda, valor: banda }))
   ];
 
-  opciones.forEach((opcion, indice) => {
+  opciones.forEach(opcion => {
     const boton = document.createElement("button");
     boton.type = "button";
-    boton.className = indice === 0
+    const seleccionada = opcion.valor === categoriaElegida;
+    boton.className = seleccionada
       ? "btn btn-dark"
       : "btn btn-outline-dark";
     boton.textContent = opcion.texto;
     boton.dataset.categoria = opcion.valor;
-    boton.setAttribute("aria-pressed", String(indice === 0));
+    boton.setAttribute("aria-pressed", String(seleccionada));
 
     boton.addEventListener("click", () => {
       categoriaElegida = opcion.valor;
