@@ -71,9 +71,134 @@
   </header>
 
   <main class="container mb-5 mukta-vaani-light">
-    <h1 class="lato-bold d-flex justify-content-center">Inicio</h1>
-    <section></section>
-    <section></section>
+    <h1 class="lato-bold text-center my-4">Cosplays</h1>
+    <section class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-4">
+
+      <div class="col">
+        <article class="card h-100">
+          <button type="button" class="cosplay-image-button"
+                  data-cosplay="chainsaw-man"
+                  aria-label="Ver proceso del cosplay de Chainsaw Man">
+            <img src="../img/cosplay/chainsaw-man1.jpg"
+                class="card-img-top cosplay-card-image"
+                alt="Cosplay de Chainsaw Man realizado por Germán">
+          </button>
+          <div class="card-body">
+            <h2 class="h5 card-title">Chainsaw Man</h2>
+            <p class="card-text text-body-secondary mb-0">Chainsaw Man · 2022</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="col">
+        <article class="card h-100">
+          <button type="button" class="cosplay-image-button"
+                  data-cosplay="katana-man"
+                  aria-label="Ver proceso del cosplay de Katana Man">
+            <img src="../img/cosplay/katana1.jpg"
+                class="card-img-top cosplay-card-image"
+                alt="Cosplay de Katana Man realizado por Germán">
+          </button>
+          <div class="card-body">
+            <h2 class="h5 card-title">Katana Man</h2>
+            <p class="card-text text-body-secondary mb-0">Chainsaw Man · 2023</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="col">
+        <article class="card h-100">
+          <button type="button" class="cosplay-image-button"
+                  data-cosplay="jotaro"
+                  aria-label="Ver proceso del cosplay de Jotaro Kujo">
+            <img src="../img/cosplay/jotaro1.jpeg"
+                class="card-img-top cosplay-card-image"
+                alt="Cosplay de Jotaro Kujo realizado por Germán">
+          </button>
+          <div class="card-body">
+            <h2 class="h5 card-title">Jotaro Kujo</h2>
+            <p class="card-text text-body-secondary mb-0">
+              JoJo's Bizarre Adventure · 2024
+            </p>
+          </div>
+        </article>
+      </div>
+
+      <div class="col">
+        <article class="card h-100">
+          <button type="button" class="cosplay-image-button"
+                  data-cosplay="sukuna"
+                  aria-label="Ver proceso del cosplay de Sukuna">
+            <img src="../img/cosplay/sukuna1.jpg"
+                class="card-img-top cosplay-card-image"
+                alt="Cosplay de Sukuna de la era Heian realizado por Germán">
+          </button>
+          <div class="card-body">
+            <h2 class="h5 card-title">Sukuna, era Heian</h2>
+            <p class="card-text text-body-secondary mb-0">Jujutsu Kaisen · 2025</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="col">
+        <article class="card h-100">
+          <button type="button" class="cosplay-image-button"
+                  data-cosplay="genos"
+                  aria-label="Ver proceso del cosplay de Genos">
+            <img src="../img/cosplay/genos1.jpg"
+                class="card-img-top cosplay-card-image"
+                alt="Cosplay de Genos realizado por Germán">
+          </button>
+          <div class="card-body">
+            <h2 class="h5 card-title">Genos</h2>
+            <p class="card-text text-body-secondary mb-0">One Punch Man · 2026</p>
+          </div>
+        </article>
+      </div>
+
+    </section>
+    <!-- Ficha del cosplay -->
+    <div class="modal fade" id="modalCosplay" tabindex="-1"
+        aria-labelledby="cosplayTitulo" aria-hidden="true">
+      <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
+        <article class="modal-content">
+          <div class="modal-header">
+            <h2 class="modal-title fs-5" id="cosplayTitulo">Cosplay</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="modal"
+                    aria-label="Cerrar"></button>
+          </div>
+
+          <div class="modal-body p-0">
+            <div class="row g-0">
+              <div class="col-12 col-lg-7 d-flex align-items-center bg-light">
+                <div id="cosplayCarrusel" class="carousel slide w-100"
+                    data-bs-interval="false">
+                  <div class="carousel-inner" id="cosplayFotos"></div>
+
+                  <button class="carousel-control-prev" type="button"
+                          data-bs-target="#cosplayCarrusel" data-bs-slide="prev"
+                          aria-label="Foto anterior">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                  </button>
+
+                  <button class="carousel-control-next" type="button"
+                          data-bs-target="#cosplayCarrusel" data-bs-slide="next"
+                          aria-label="Foto siguiente">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="col-12 col-lg-5 p-4 p-lg-5">
+                <p id="cosplayDatos" class="text-body-secondary"></p>
+                <h3 class="h5">Cómo lo hice</h3>
+                <p id="cosplayProceso" class="cosplay-process"></p>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
   </main>
   <footer class="text-light py-5">
   <div class="container px-4">
@@ -111,5 +236,6 @@
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js"></script>  
     <script src="../js/script.js"></script>
+    <script src="../js/cosplay.js"></script>
 </body>
 </html>

@@ -1,99 +1,20 @@
+/* =========================================================
+   1. Base y colores
+   ========================================================= */
 * {
-    box-sizing: border-box;
+  box-sizing: border-box;
 }
+
 :root {
-  --bordo:#760300;
-  --borde-dorado:#F8B334;
-  --naranja-oscuro:#D56416;
+  --bordo: #760300;
+  --blanco: #fff;
+  --gris-claro: #f2f0ed;
+  --sombra-header: 0 0.25rem 0.75rem rgb(0 0 0 / 12%);
 }
 
-.borde-dorado {
-  border-color:var(--borde-dorado);
-}
-.site-header {
-  background-color: #fff;
-  z-index: 1030;
-  isolation: isolate;
-  transition: box-shadow 0.25s ease;
-}
-
-.carousel {
-  position: relative;
-  z-index: 0;
-}
-
-.home-carousel .carousel-item {
-  height: 50vh;
-  height: 50dvh;
-  overflow: hidden;
-}
-
-.home-carousel .carousel-item img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-.img-hacia-arriba {
-  object-position: 50% 25%;
-}
-@media (min-width: 768px) {
-  .home-carousel .carousel-item {
-    height: 82vh;
-    height: 82dvh;
-  }
-}
-
-.site-navbar {
-  padding-block: 0.5rem;
-  transition: padding 0.25s ease;
-}
-
-.site-navbar .navbar-brand img {
-  display: block;
-  height: 85px;
-  width: auto;
-  transition: height 0.25s ease;
-}
-
-.site-navbar .nav-link {
-  transition: padding 0.25s ease;
-}
-
-.site-header.is-compact {
-  box-shadow: 0 0.25rem 0.75rem rgb(0 0 0 / 12%);
-}
-
-.site-header.is-compact .site-navbar {
-  padding-block: 0.15rem;
-}
-
-.site-header.is-compact .navbar-brand img {
-  height: 56px;
-}
-
-.site-header.is-compact .nav-link {
-  padding-block: 0.35rem;
-}
-section [class^="container"] {
-    padding: 4rem 2rem;
-  }
-@media screen and (min-width: 1024px) {
-  section [class^="container"] {
-    padding: 4rem;
-  }
-  nav [class^="container"] {
-    padding: 0 4rem;
-  }
-}
-@media (prefers-reduced-motion: reduce) {
-  .site-header,
-  .site-navbar,
-  .site-navbar .navbar-brand img,
-  .site-navbar .nav-link {
-    transition: none;
-  }
-}
-
+/* =========================================================
+   2. Tipografías y encabezados
+   ========================================================= */
 .lato-regular {
   font-family: "Lato", sans-serif;
   font-weight: 400;
@@ -106,104 +27,223 @@ section [class^="container"] {
   font-style: normal;
 }
 
-.lato-black {
-  font-family: "Lato", sans-serif;
-  font-weight: 900;
-  font-style: normal;
-}
 .mukta-vaani-light {
   font-family: "Mukta Vaani", sans-serif;
   font-weight: 300;
   font-style: normal;
 }
 
-.mukta-vaani-regular {
-  font-family: "Mukta Vaani", sans-serif;
-  font-weight: 400;
-  font-style: normal;
-}
-
-.mukta-vaani-medium {
-  font-family: "Mukta Vaani", sans-serif;
-  font-weight: 500;
-  font-style: normal;
-}
-
 h1 {
   color: var(--bordo);
 }
+
 .divisor-bordo {
-  height: 3px;
-  width: 100px;
+  width: 6.25rem;
+  height: 0.1875rem;
+  margin-top: 0.9375rem;
   background-color: var(--bordo);
-  margin-top: 15px;
 }
-footer .list-unstyled li + li {
-  margin-top: 0.5rem;
+
+/* =========================================================
+   3. Header y navegación fija
+   ========================================================= */
+.site-header {
+  z-index: 1030;
+  isolation: isolate;
+  background-color: var(--blanco);
+  transition: box-shadow 0.25s ease;
 }
+
+.site-navbar {
+  padding-block: 0.5rem;
+  transition: padding 0.25s ease;
+}
+
+.site-navbar > .container-fluid {
+  padding-inline: 1rem;
+}
+
+.site-navbar .navbar-brand img {
+  display: block;
+  width: auto;
+  height: 5.3125rem;
+  transition: height 0.25s ease;
+}
+
+.site-navbar .nav-link {
+  transition: padding 0.25s ease;
+}
+
+.site-header.is-compact {
+  box-shadow: var(--sombra-header);
+}
+
+.site-header.is-compact .site-navbar {
+  padding-block: 0.15rem;
+}
+
+.site-header.is-compact .navbar-brand img {
+  height: 3.5rem;
+}
+
+.site-header.is-compact .nav-link {
+  padding-block: 0.35rem;
+}
+
+/* =========================================================
+   4. Carrusel de inicio
+   ========================================================= */
+.home-carousel .carousel-item {
+  height: 50vh;
+  height: 50dvh;
+  overflow: hidden;
+}
+
+.home-carousel .carousel-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.img-hacia-arriba {
+  object-position: 50% 25%;
+}
+
+/* =========================================================
+   5. Tarjetas e imágenes de trayectoria
+   ========================================================= */
+.tarjeta-imagen {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+/* =========================================================
+   6. Footer
+   ========================================================= */
 footer {
   background-color: var(--bordo);
 }
 
-/* Categorías visibles que se acomodan en varias líneas en pantallas pequeñas. */
+footer .list-unstyled li + li {
+  margin-top: 0.5rem;
+}
+
+/* =========================================================
+   7. Shop: filtros, productos y modal
+   ========================================================= */
 .shop-categories {
   display: flex;
   flex-wrap: wrap;
   gap: 0.5rem;
 }
 
-/* Evita que el reemplazo de imagen altere el tamaño de las tarjetas. */
 .product-image {
   width: 100%;
   aspect-ratio: 4 / 3;
   object-fit: cover;
 }
 
-/* La foto funciona como botón que abre la ficha del producto. */
 .product-image-button {
   display: block;
+  width: 100%;
   cursor: zoom-in;
-  background: #f2f0ed;
+  background: var(--gris-claro);
 }
 
-.product-image-button:focus-visible {
-  outline: 3px solid var(--bordo);
-  outline-offset: 3px;
+.product-image-button:focus-visible,
+.cosplay-image-button:focus-visible {
   z-index: 1;
+  outline: 0.1875rem solid var(--bordo);
+  outline-offset: 0.1875rem;
 }
 
-/* El carrusel de la ficha conserva una altura cómoda y recorta sin deformar. */
 .product-detail-image {
   display: block;
   width: 100%;
-  height: min(70vh, 680px);
+  height: min(70vh, 42.5rem);
   object-fit: contain;
-  background: #fff;
+  background: var(--blanco);
 }
 
 #detalleCarrusel .carousel-control-prev-icon,
-#detalleCarrusel .carousel-control-next-icon {
+#detalleCarrusel .carousel-control-next-icon,
+#cosplayCarrusel .carousel-control-prev-icon,
+#cosplayCarrusel .carousel-control-next-icon {
   filter: invert(1);
 }
 
-/* Recorta las fotos de las tarjetas de trayectoria sin deformarlas. */
-.tarjeta-imagen {
+/* =========================================================
+   8. Cosplay: tarjetas, galería y modal
+   ========================================================= */
+.cosplay-image-button {
   display: block;
   width: 100%;
-  height: 100%;
-  min-height: 270px;
+  padding: 0;
+  border: 0;
+  cursor: zoom-in;
+  background: transparent;
+}
+
+.cosplay-card-image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
   object-fit: cover;
 }
 
-@media (max-width: 767.98px) {
-  .tarjeta-imagen {
-    height: auto;
-    aspect-ratio: 4 / 3;
-  }
+.cosplay-detail-image {
+  display: block;
+  width: 100%;
+  height: min(70vh, 42.5rem);
+  object-fit: contain;
+  background: var(--blanco);
 }
 
-/* Limita el largo del modal y permite desplazarse si el texto crece. */
+.cosplay-process {
+  white-space: pre-line;
+}
+
+/* =========================================================
+   9. Modales y accesibilidad
+   ========================================================= */
 #modalAcercaDe .modal-body {
   max-height: 70vh;
   overflow-y: auto;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .site-header,
+  .site-navbar,
+  .site-navbar .navbar-brand img,
+  .site-navbar .nav-link {
+    transition: none;
+  }
+}
+
+/* =========================================================
+   10. Pantallas medianas y grandes
+   ========================================================= */
+@media (min-width: 768px) {
+  .home-carousel .carousel-item {
+    height: 82vh;
+    height: 82dvh;
+  }
+
+  .site-navbar > .container-fluid {
+    padding-inline: 2rem;
+  }
+
+  .tarjeta-imagen {
+    height: 100%;
+    min-height: 16.875rem;
+    aspect-ratio: auto;
+  }
+}
+
+@media (min-width: 1024px) {
+  .site-navbar > .container-fluid {
+    padding-inline: 4rem;
+  }
 }
