@@ -168,9 +168,7 @@ footer .list-unstyled li + li {
 }
 
 #detalleCarrusel .carousel-control-prev-icon,
-#detalleCarrusel .carousel-control-next-icon,
-#cosplayCarrusel .carousel-control-prev-icon,
-#cosplayCarrusel .carousel-control-next-icon {
+#detalleCarrusel .carousel-control-next-icon {
   filter: invert(1);
 }
 
@@ -198,7 +196,7 @@ footer .list-unstyled li + li {
   width: 100%;
   height: min(70vh, 42.5rem);
   object-fit: contain;
-  background: var(--blanco);
+  background: #212529;
 }
 
 .cosplay-process {
@@ -206,7 +204,39 @@ footer .list-unstyled li + li {
 }
 
 /* =========================================================
-   9. Modales y accesibilidad
+   9. Portafolio de dibujos
+   ========================================================= */
+.dibujo-card-button {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  cursor: zoom-in;
+  background: transparent;
+}
+
+.dibujo-card-button:focus-visible {
+  outline: 0.1875rem solid var(--bordo);
+  outline-offset: 0.1875rem;
+}
+
+.dibujo-card-imagen {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.dibujo-modal-imagen {
+  display: block;
+  width: 100%;
+  height: min(68vh, 42.5rem);
+  object-fit: contain;
+  background: #212529;
+}
+
+/* =========================================================
+   10. Modales y accesibilidad
    ========================================================= */
 #modalAcercaDe .modal-body {
   max-height: 70vh;
@@ -223,7 +253,7 @@ footer .list-unstyled li + li {
 }
 
 /* =========================================================
-   10. Pantallas medianas y grandes
+   11. Pantallas medianas y grandes
    ========================================================= */
 @media (min-width: 768px) {
   .home-carousel .carousel-item {

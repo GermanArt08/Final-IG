@@ -15,7 +15,7 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
     
     <!--LIBRERÍAS-->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css">
+    
 
     <!--ESTILOS PROPIOS-->
     <link rel="stylesheet" href="../css/estilos.css">
@@ -72,8 +72,32 @@
 
   <main class="container mb-5 mukta-vaani-light">
     <h1 class="lato-bold text-center my-4">Dibujos</h1>
-    <section></section>
-    <section></section>
+    <p class="text-center mb-4">Una selección de dibujos, estudios y obras de distintas etapas y técnicas. Hacé clic en una imagen para verla completa.</p>
+    <section id="galeriaDibujos" class="row row-cols-2 row-cols-sm-3 row-cols-lg-4 g-3 g-md-4" aria-label="Galería de dibujos"></section>
+
+    <!-- Ficha de cada dibujo: una imagen completa y su fecha de archivo. -->
+    <div class="modal fade" id="modalDibujo" tabindex="-1"
+         aria-labelledby="dibujoModalTitulo" aria-hidden="true">
+      <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
+        <article class="modal-content">
+          <div class="modal-header">
+            <h2 class="modal-title fs-5" id="dibujoModalTitulo">Dibujo</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="modal"
+                    aria-label="Cerrar"></button>
+          </div>
+          <div class="modal-body p-0">
+            <div class="row g-0">
+              <div class="col-12 col-lg-8 bg-dark d-flex align-items-center">
+                <img id="dibujoModalImagen" class="dibujo-modal-imagen" alt="">
+              </div>
+              <div class="col-12 col-lg-4 p-4 p-lg-5">
+                <p id="dibujoModalFecha" class="mb-0"></p>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
   </main>
   <footer class="text-light py-5">
   <div class="container px-4">
@@ -109,7 +133,7 @@
         </div>   
   </footer>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js"></script>  
+    <script src="../js/dibujos.js"></script>
     <script src="../js/script.js"></script>
 </body>
 </html>
