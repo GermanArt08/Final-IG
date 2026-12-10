@@ -15,7 +15,8 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
     
     <!--LIBRERÍAS-->
-    
+    <!-- Leaflet -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="anonymous">
 
     <!--ESTILOS PROPIOS-->
     <link rel="stylesheet" href="../css/estilos.css">
@@ -134,8 +135,10 @@
           </div>
           <div class="modal-body">
             <p>Somos una familia que comenzó este emprendimiento como un juego, buceando en la imaginación y plasmándolo en distintos materiales a través de espátulas, tornos, pinceles y lápices, piezas únicas destinadas para observar y apreciar, hemos disfrutado cada obra terminada y la apasionante vida que nos dan los nuevos proyectos.</p>
-            <h3 class="fs-4">Cómo empezamos...</h3>
-            <p>Comenzando el proyecto de arte en 2010, se acentuó en 2018 con nuevas herramientas y materiales como resina y plásticos. Nunca hemos dejado de imaginar que es lo que a nosotros nos gustaría ver en un hogar, en una vidriera de local, o en una galería y tu <a href="../contacto/index.html">consulta</a> nos sería muy bienvenida. <br>Gracias por visitarnos.</p>
+            <h3 class="fs-5">Cómo empezamos...</h3>
+            <p>Comenzando el proyecto de arte en 2010, se acentuó en 2018 con nuevas herramientas y materiales como resina y plásticos. Nunca hemos dejado de imaginar que es lo que a nosotros nos gustaría ver en un hogar, en una vidriera de local, o en una galería y tu <a href="../contacto/index.html">consulta</a> nos sería muy bienvenida. 
+            <br>Gracias por visitarnos.</p>
+            <h3 class="fs-5"><i class="bi-geo-alt-fill"></i><a href="#mapas">Dónde encontrarnos</a></h3>
           </div>
         </article>
       </div>
@@ -191,6 +194,10 @@
         </article>
       </div>
     </div>
+    <h3 id="mapas" tabindex="-1" class="mt-4 fs-5"><a href="../contacto/index.html" class="text-dark text-decoration-none">Podés encontrarnos todos los domingos en la calle Chile, entre Defensa y Balcarce (San Telmo):</a></h3>
+    <div id="mapaSanTelmo" class="mapa mt-4"></div>
+    <h3 class="mt-4 fs-5"><a href="../contacto/index.html" class="text-dark text-decoration-none">O coordinar un retiro en Ramos Mejía:</a></h3>
+    <div id="mapaRamos" class="mapa mt-4"></div>
   </main>
   <footer class="text-light py-5">
   <div class="container px-4">
@@ -228,5 +235,7 @@
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
     <script src="../js/script.js"></script>  
     <script src="../js/shop.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="anonymous"></script>
+    <script src="../js/mapa.js"></script>
 </body>
 </html>

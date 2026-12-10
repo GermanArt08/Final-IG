@@ -14,6 +14,26 @@ const campoBusqueda = document.querySelector("#buscar-producto");
 const modalDetalle = document.querySelector("#modalDetalleProducto");
 const detalleCarrusel = document.querySelector("#detalleCarrusel");
 const detalleImagenes = document.querySelector("#detalleImagenes");
+const modalAcerca = document.querySelector("#modalAcercaDe");
+const enlaceMapas = modalAcerca?.querySelector('a[href="#mapas"]');
+
+// Cierra el modal antes de desplazar la página hasta el título de los mapas.
+if (modalAcerca && enlaceMapas) {
+  enlaceMapas.addEventListener("click", evento => {
+    evento.preventDefault();
+
+    const tituloMapas = document.querySelector("#mapas");
+    if (!tituloMapas) return;
+
+    modalAcerca.addEventListener("hidden.bs.modal", () => {
+      history.pushState(null, "", "#mapas");
+      tituloMapas.scrollIntoView({ behavior: "smooth", block: "start" });
+      tituloMapas.focus({ preventScroll: true });
+    }, { once: true });
+
+    bootstrap.Modal.getOrCreateInstance(modalAcerca).hide();
+  });
+}
 
 // Número internacional sin +, espacios ni guiones.
 const numeroWhatsApp = "5491153856084";
