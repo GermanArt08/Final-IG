@@ -297,3 +297,36 @@ footer .list-unstyled li + li {
   color: #dc3545;
   font-weight: 500;
 }
+
+/* Tarjetas horizontales de la página Mis redes. */
+.redes-imagen-link {
+  display: grid;
+  min-height: 14rem;
+  height: 100%;
+  color: inherit;
+  text-decoration: none;
+  background: #212529;
+}
+.redes-imagen-placeholder {
+  display: grid;
+  min-height: 14rem;
+  padding: 1rem;
+  place-items: center;
+  color: #dee2e6;
+  text-align: center;
+  background: #343a40;
+}
+.redes-imagen-link:hover .redes-imagen-placeholder,
+.redes-imagen-link:focus-visible .redes-imagen-placeholder {
+  background: #495057;
+}
+@media (min-width: 992px) {
+  .redes-imagen-link,
+  .redes-imagen-placeholder { min-height: 100%; }
+}
+.redes-imagen-link img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
