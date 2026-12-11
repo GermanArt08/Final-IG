@@ -2,6 +2,14 @@ document.addEventListener("DOMContentLoaded", function() {
 
     // Obtener los elementos principales del formulario.
     const form = document.getElementById("formContacto");
+    // Abre un chat directo al WhatsApp de contacto.
+    const enlaceWhatsapp = document.getElementById("detalleWhatsapp");
+    const numeroWhatsApp = "5491153856084"; // Formato internacional, sin + ni espacios.
+    if (enlaceWhatsapp) {
+        const mensaje = "Hola, estaba mirando tu página y quería saber...";
+        enlaceWhatsapp.href = `https://wa.me/${numeroWhatsApp}?text=${encodeURIComponent(mensaje)}`;
+    }
+
 
     // Si el script se carga en una página que no tiene este formulario, no continúa.
     if (!form) {
