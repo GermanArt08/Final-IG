@@ -88,19 +88,19 @@
 
       <div class="col-12 col-lg-7">
         <form id="formContacto" class="formulario-carta" method="post" enctype="multipart/form-data" novalidate>
-          <div class="campo">
+          <div class="campo mb-3">
             <label for="nombre">Tu nombre</label>
             <input type="text" id="nombre" name="nombre" class="form-control" autocomplete="name" aria-describedby="error-nombre" maxlength="60" required>
             <p class="invalid-feedback" id="error-nombre" aria-live="polite"></p>
           </div>
 
-          <div class="campo">
+          <div class="campo mb-3">
             <label for="email">Tu correo electrónico</label>
             <input type="email" id="email" name="email" class="form-control" autocomplete="email" aria-describedby="error-email" placeholder="stahl@gmail.com" required>
             <p class="invalid-feedback" id="error-email" aria-live="polite"></p>
           </div>
 
-          <div class="campo">
+          <div class="campo mb-3">
             <label for="motivo">Motivo del mensaje</label>
             <select id="motivo" name="motivo" class="form-select" aria-describedby="error-motivo" aria-controls="campos-condicionales" required>
               <option value="">Elegí una opción</option>
@@ -114,35 +114,35 @@
           </div>
 
           <div id="campos-condicionales" aria-live="polite">
-            <div class="campo" id="campo-archivo-cuadro" hidden>
+            <div class="campo mb-3" id="campo-archivo-cuadro" hidden>
               <label for="archivo-cuadro">Adjuntar una referencia para el cuadro (opcional)</label>
               <input type="file" id="archivo-cuadro" name="archivoCuadro" class="form-control" accept="image/*,.zip" aria-describedby="ayuda-archivo-cuadro error-archivo-cuadro">
               <p class="form-text" id="ayuda-archivo-cuadro">Podés adjuntar un solo archivo. Si necesitás enviar varias imágenes, unilas en un archivo .zip.</p>
               <p class="invalid-feedback" id="error-archivo-cuadro" aria-live="polite"></p>
             </div>
 
-            <div class="campo" id="campo-archivo-prop" hidden>
+            <div class="campo mb-3" id="campo-archivo-prop" hidden>
               <label for="archivo-prop">Adjuntar una referencia para el prop (opcional)</label>
               <input type="file" id="archivo-prop" name="archivoProp" class="form-control" accept="image/*,.zip" aria-describedby="ayuda-archivo-prop error-archivo-prop">
               <p class="form-text" id="ayuda-archivo-prop">Podés adjuntar un solo archivo. Si necesitás enviar varias imágenes, unilas en un archivo .zip.</p>
               <p class="invalid-feedback" id="error-archivo-prop" aria-live="polite"></p>
             </div>
 
-            <div class="campo" id="campo-archivo-cosplay" hidden>
+            <div class="campo mb-3" id="campo-archivo-cosplay" hidden>
               <label for="archivo-cosplay">Adjuntar una imagen, video o archivo ZIP (opcional)</label>
               <input type="file" id="archivo-cosplay" name="archivoCosplay" class="form-control" accept="image/*,video/*,.zip" aria-describedby="ayuda-archivo-cosplay error-archivo-cosplay">
               <p class="form-text" id="ayuda-archivo-cosplay">Podés adjuntar un solo archivo. Si necesitás enviar varias imágenes, unilas en un archivo .zip.</p>
               <p class="invalid-feedback" id="error-archivo-cosplay" aria-live="polite"></p>
             </div>
 
-            <div class="campo" id="campo-titulo-otro" hidden>
+            <div class="campo mb-3" id="campo-titulo-otro" hidden>
               <label for="titulo-otro">Título del mensaje</label>
               <input type="text" id="titulo-otro" name="tituloOtro" class="form-control" maxlength="100" aria-describedby="error-titulo-otro">
               <p class="invalid-feedback" id="error-titulo-otro" aria-live="polite"></p>
             </div>
           </div>
 
-          <div class="campo">
+          <div class="campo mb-3">
             <label for="mensaje">Tu mensaje</label>
             <textarea id="mensaje" name="mensaje" class="form-control" rows="5" aria-describedby="error-mensaje contadorMensaje" minlength="20" maxlength="500" required></textarea>
             <p class="contador" id="contadorMensaje">0 / 500</p>
