@@ -71,9 +71,87 @@
   </header>
 
   <main class="container mb-5 mukta-vaani-light">
-    <h1 class="lato-bold d-flex justify-content-center">Inicio</h1>
-    <section></section>
-    <section></section>
+    <h1 class="lato-bold text-center my-4">Contacto</h1>
+    <div class="row g-4">
+      <aside class="col-12 col-lg-5">
+        <div class="credito-bloque">
+          <h2>Antes de escribir</h2>
+          <ul>
+            <li>Para un cuadro personalizado, contame qué álbum y artista buscás.</li>
+            <li>Para un prop, describí qué objeto querés y de qué personaje o serie es.</li>
+            <li>Tu nombre, correo, motivo y mensaje son obligatorios. Los archivos adjuntos son opcionales.</li>
+          </ul>
+        </div>
+      </aside>
+
+      <div class="col-12 col-lg-7">
+        <form id="formContacto" class="formulario-carta" method="post" enctype="multipart/form-data" novalidate>
+          <div class="campo">
+            <label for="nombre">Tu nombre</label>
+            <input type="text" id="nombre" name="nombre" class="form-control" autocomplete="name" aria-describedby="error-nombre" maxlength="60" required>
+            <p class="invalid-feedback" id="error-nombre" aria-live="polite"></p>
+          </div>
+
+          <div class="campo">
+            <label for="email">Tu correo electrónico</label>
+            <input type="email" id="email" name="email" class="form-control" autocomplete="email" aria-describedby="error-email" placeholder="stahl@gmail.com" required>
+            <p class="invalid-feedback" id="error-email" aria-live="polite"></p>
+          </div>
+
+          <div class="campo">
+            <label for="motivo">Motivo del mensaje</label>
+            <select id="motivo" name="motivo" class="form-select" aria-describedby="error-motivo" aria-controls="campos-condicionales" required>
+              <option value="">Elegí una opción</option>
+              <option value="cuadro">Quiero comprar un cuadro</option>
+              <option value="encargo-cuadro">Quiero un cuadro personalizado</option>
+              <option value="encargo-prop">Quiero encargar un prop de cosplay</option>
+              <option value="cosplay">Quiero mostrar mi cosplay hecho con un video tuyo</option>
+              <option value="otro">Otro motivo</option>
+            </select>
+            <p class="invalid-feedback" id="error-motivo" aria-live="polite"></p>
+          </div>
+
+          <div id="campos-condicionales" aria-live="polite">
+            <div class="campo" id="campo-archivo-cuadro" hidden>
+              <label for="archivo-cuadro">Adjuntar una referencia para el cuadro (opcional)</label>
+              <input type="file" id="archivo-cuadro" name="archivoCuadro" class="form-control" accept="image/*,.zip" aria-describedby="ayuda-archivo-cuadro error-archivo-cuadro">
+              <p class="form-text" id="ayuda-archivo-cuadro">Podés adjuntar un solo archivo. Si necesitás enviar varias imágenes, unilas en un archivo .zip.</p>
+              <p class="invalid-feedback" id="error-archivo-cuadro" aria-live="polite"></p>
+            </div>
+
+            <div class="campo" id="campo-archivo-prop" hidden>
+              <label for="archivo-prop">Adjuntar una referencia para el prop (opcional)</label>
+              <input type="file" id="archivo-prop" name="archivoProp" class="form-control" accept="image/*,.zip" aria-describedby="ayuda-archivo-prop error-archivo-prop">
+              <p class="form-text" id="ayuda-archivo-prop">Podés adjuntar un solo archivo. Si necesitás enviar varias imágenes, unilas en un archivo .zip.</p>
+              <p class="invalid-feedback" id="error-archivo-prop" aria-live="polite"></p>
+            </div>
+
+            <div class="campo" id="campo-archivo-cosplay" hidden>
+              <label for="archivo-cosplay">Adjuntar una imagen, video o archivo ZIP (opcional)</label>
+              <input type="file" id="archivo-cosplay" name="archivoCosplay" class="form-control" accept="image/*,video/*,.zip" aria-describedby="ayuda-archivo-cosplay error-archivo-cosplay">
+              <p class="form-text" id="ayuda-archivo-cosplay">Podés adjuntar un solo archivo. Si necesitás enviar varias imágenes, unilas en un archivo .zip.</p>
+              <p class="invalid-feedback" id="error-archivo-cosplay" aria-live="polite"></p>
+            </div>
+
+            <div class="campo" id="campo-titulo-otro" hidden>
+              <label for="titulo-otro">Título del mensaje</label>
+              <input type="text" id="titulo-otro" name="tituloOtro" class="form-control" maxlength="100" aria-describedby="error-titulo-otro">
+              <p class="invalid-feedback" id="error-titulo-otro" aria-live="polite"></p>
+            </div>
+          </div>
+
+          <div class="campo">
+            <label for="mensaje">Tu mensaje</label>
+            <textarea id="mensaje" name="mensaje" class="form-control" rows="5" aria-describedby="error-mensaje contadorMensaje" minlength="20" maxlength="500" required></textarea>
+            <p class="contador" id="contadorMensaje">0 / 500</p>
+            <p class="invalid-feedback" id="error-mensaje" aria-live="polite"></p>
+          </div>
+
+          <p id="estado-envio" class="mt-3" role="status" aria-live="polite" tabindex="-1"></p>
+          <button type="submit" class="btn btn-outline-dark">Enviar mensaje</button>
+        </form>
+      </div>
+    </div>
   </main>
   <footer class="text-light py-5">
   <div class="container px-4">
@@ -110,5 +188,6 @@
   </footer>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
     <script src="../js/script.js"></script>
+    <script src="../js/contacto.js"></script>
 </body>
 </html>

@@ -289,3 +289,11 @@ footer .list-unstyled li + li {
     padding-inline: 4rem;
   }
 }
+
+/* =========================================================
+   12. Formulario de contacto
+   ========================================================= */
+.formulario-carta .invalid-feedback {
+  color: #dc3545;
+  font-weight: 500;
+}
