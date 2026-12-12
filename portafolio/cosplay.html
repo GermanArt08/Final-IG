@@ -74,91 +74,21 @@
     <h1 class="lato-bold text-center my-4">Cosplays</h1>
     <div class="divisor-bordo mx-auto mb-4"></div>
     
-    <section class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-4">
+    <p class="text-center mb-4">Los cosplays que fui haciendo a lo largo de los años.
+    Hacé clic en una imagen para verla completa y ver más información.</p>
 
-      <div class="col">
-        <article class="card h-100">
-          <button type="button" class="cosplay-image-button"
-                  data-cosplay="chainsaw-man"
-                  aria-label="Ver proceso del cosplay de Chainsaw Man">
-            <img src="../img/cosplay/chainsaw-man1.jpg"
-                class="card-img-top cosplay-card-image"
-                alt="Cosplay de Chainsaw Man realizado por Germán">
-          </button>
-          <div class="card-body">
-            <h2 class="h5 card-title">Chainsaw Man</h2>
-            <p class="card-text text-body-secondary mb-0">Chainsaw Man · 2022</p>
-          </div>
-        </article>
-      </div>
+    <!-- Botones para ordenar por año -->
+    <div class="d-flex justify-content-center flex-wrap gap-2 mb-4">
+        <button id="cosplayOrdenReciente" class="btn btn-dark" type="button">Más recientes primero</button>
+        <button id="cosplayOrdenAntiguo" class="btn btn-outline-dark" type="button">Más antiguos primero</button>
+    </div>
 
-      <div class="col">
-        <article class="card h-100">
-          <button type="button" class="cosplay-image-button"
-                  data-cosplay="katana-man"
-                  aria-label="Ver proceso del cosplay de Katana Man">
-            <img src="../img/cosplay/katana1.jpg"
-                class="card-img-top cosplay-card-image"
-                alt="Cosplay de Katana Man realizado por Germán">
-          </button>
-          <div class="card-body">
-            <h2 class="h5 card-title">Katana Man</h2>
-            <p class="card-text text-body-secondary mb-0">Chainsaw Man · 2023</p>
-          </div>
-        </article>
-      </div>
-
-      <div class="col">
-        <article class="card h-100">
-          <button type="button" class="cosplay-image-button"
-                  data-cosplay="jotaro"
-                  aria-label="Ver proceso del cosplay de Jotaro Kujo">
-            <img src="../img/cosplay/jotaro1.jpeg"
-                class="card-img-top cosplay-card-image"
-                alt="Cosplay de Jotaro Kujo realizado por Germán">
-          </button>
-          <div class="card-body">
-            <h2 class="h5 card-title">Jotaro Kujo</h2>
-            <p class="card-text text-body-secondary mb-0">
-              JoJo's Bizarre Adventure · 2024
-            </p>
-          </div>
-        </article>
-      </div>
-
-      <div class="col">
-        <article class="card h-100">
-          <button type="button" class="cosplay-image-button"
-                  data-cosplay="sukuna"
-                  aria-label="Ver proceso del cosplay de Sukuna">
-            <img src="../img/cosplay/sukuna1.jpg"
-                class="card-img-top cosplay-card-image"
-                alt="Cosplay de Sukuna de la era Heian realizado por Germán">
-          </button>
-          <div class="card-body">
-            <h2 class="h5 card-title">Sukuna, era Heian</h2>
-            <p class="card-text text-body-secondary mb-0">Jujutsu Kaisen · 2025</p>
-          </div>
-        </article>
-      </div>
-
-      <div class="col">
-        <article class="card h-100">
-          <button type="button" class="cosplay-image-button"
-                  data-cosplay="genos"
-                  aria-label="Ver proceso del cosplay de Genos">
-            <img src="../img/cosplay/genos1.jpg"
-                class="card-img-top cosplay-card-image"
-                alt="Cosplay de Genos realizado por Germán">
-          </button>
-          <div class="card-body">
-            <h2 class="h5 card-title">Genos</h2>
-            <p class="card-text text-body-secondary mb-0">One Punch Man · 2026</p>
-          </div>
-        </article>
-      </div>
-
+    <!-- Galería generada mediante JavaScript -->
+    <section id="galeriaCosplays"
+            class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-4"
+            aria-label="Galería de cosplays">
     </section>
+
     <!-- Ficha del cosplay -->
     <div class="modal fade" id="modalCosplay" tabindex="-1"
         aria-labelledby="cosplayTitulo" aria-hidden="true">

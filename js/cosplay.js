@@ -71,6 +71,82 @@ const datosCosplays = {
   }
 };
 
+// Orden de los cosplays disponibles
+let ordenCosplays = [
+    "chainsaw-man",
+    "katana-man",
+    "jotaro",
+    "sukuna",
+    "genos"
+];
+
+// Elementos de la página
+const galeriaCosplays = document.querySelector("#galeriaCosplays");
+
+const btnCosplayReciente = document.querySelector("#cosplayOrdenReciente");
+
+const btnCosplayAntiguo = document.querySelector("#cosplayOrdenAntiguo");
+
+// Genera las tarjetas de los cosplays
+function mostrarCosplays(listaCosplays) {
+
+    // Limpiamos la galería antes de volver a mostrarla
+    galeriaCosplays.innerHTML = "";
+
+    listaCosplays.forEach(id => {
+
+        let cosplay = datosCosplays[id];
+
+        const columna = document.createElement("div");
+        columna.className = "col";
+
+        const tarjeta = document.createElement("article");
+        tarjeta.className = "card h-100";
+
+        // Botón que permite abrir el modal
+        const boton = document.createElement("button");
+        boton.type = "button";
+        boton.className = "cosplay-image-button";
+
+        boton.setAttribute(
+            "aria-label",
+            `Ver proceso del cosplay de ${cosplay.nombre}`
+        );
+
+        boton.addEventListener("click", () => {
+            abrirFichaCosplay(id);
+        });
+
+        // Imagen principal del cosplay
+        const imagen = document.createElement("img");
+        imagen.src = cosplay.fotos[0];
+        imagen.alt = `Cosplay de ${cosplay.nombre} realizado por Germán`;
+        imagen.className = "card-img-top cosplay-card-image";
+        imagen.loading = "lazy";
+
+        boton.append(imagen);
+
+        // Información de la tarjeta
+        const cuerpo = document.createElement("div");
+        cuerpo.className = "card-body";
+
+        const titulo = document.createElement("h2");
+        titulo.className = "h5 card-title";
+        titulo.textContent = cosplay.nombre;
+
+        const datos = document.createElement("p");
+        datos.className = "card-text text-body-secondary mb-0";
+        datos.textContent = `${cosplay.serie} · ${cosplay.anio}`;
+
+        cuerpo.append(titulo, datos);
+
+        tarjeta.append(boton, cuerpo);
+        columna.append(tarjeta);
+
+        galeriaCosplays.append(columna);
+
+    });
+}
 const modalCosplay = document.querySelector("#modalCosplay");
 const carruselCosplay = document.querySelector("#cosplayCarrusel");
 const fotosCosplay = document.querySelector("#cosplayFotos");
@@ -111,8 +187,56 @@ function abrirFichaCosplay(id) {
   bootstrap.Modal.getOrCreateInstance(modalCosplay).show();
 }
 
-document.querySelectorAll("[data-cosplay]").forEach(boton => {
-  boton.addEventListener("click", () => {
-    abrirFichaCosplay(boton.dataset.cosplay);
-  });
+// Ordenar del más reciente al más antiguo
+btnCosplayReciente.addEventListener("click", () => {
+
+    let cosplaysOrdenados = [...ordenCosplays];
+
+    cosplaysOrdenados.sort((a, b) => {
+        return Number(datosCosplays[b].anio) -
+               Number(datosCosplays[a].anio);
+    });
+
+    mostrarCosplays(cosplaysOrdenados);
+
+    actualizarBotonesCosplay(btnCosplayReciente);
+
 });
+
+
+// Ordenar del más antiguo al más reciente
+btnCosplayAntiguo.addEventListener("click", () => {
+
+    let cosplaysOrdenados = [...ordenCosplays];
+
+    cosplaysOrdenados.sort((a, b) => {
+        return Number(datosCosplays[a].anio) -
+               Number(datosCosplays[b].anio);
+    });
+
+    mostrarCosplays(cosplaysOrdenados);
+
+    actualizarBotonesCosplay(btnCosplayAntiguo);
+
+});
+
+
+// Cambiar la apariencia del botón seleccionado
+function actualizarBotonesCosplay(botonActivo) {
+
+    btnCosplayReciente.className = "btn btn-outline-dark";
+    btnCosplayAntiguo.className = "btn btn-outline-dark";
+
+    botonActivo.className = "btn btn-dark";
+
+}
+
+// Mostrar inicialmente los cosplays más recientes
+let cosplaysIniciales = [...ordenCosplays];
+
+cosplaysIniciales.sort((a, b) => {
+    return Number(datosCosplays[b].anio) -
+           Number(datosCosplays[a].anio);
+});
+
+mostrarCosplays(cosplaysIniciales);

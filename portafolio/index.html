@@ -74,8 +74,28 @@
     <h1 class="lato-bold text-center my-4">Dibujos</h1>
     <div class="divisor-bordo mx-auto mb-4"></div>
     
-    <p class="text-center mb-4">Una selección de dibujos, estudios y obras de distintas etapas y técnicas. Hacé clic en una imagen para verla completa.</p>
-    <section id="galeriaDibujos" class="row row-cols-2 row-cols-sm-3 row-cols-lg-4 g-3 g-md-4" aria-label="Galería de dibujos"></section>
+    <p class="text-center mb-4">
+    Una selección de dibujos, estudios y obras de distintas etapas y técnicas.
+    Hacé clic en una imagen para verla completa.
+    </p>
+
+    <!-- Botones para ordenar por fecha -->
+    <div class="d-flex justify-content-center flex-wrap gap-2 mb-4">
+
+        <button id="ordenReciente" class="btn btn-dark" type="button">
+            Más recientes primero
+        </button>
+
+        <button id="ordenAntiguo" class="btn btn-outline-dark" type="button">
+            Más antiguos primero
+        </button>
+
+    </div>
+
+    <section id="galeriaDibujos"
+            class="row row-cols-2 row-cols-sm-3 row-cols-lg-4 g-3 g-md-4"
+            aria-label="Galería de dibujos">
+    </section>
 
     <!-- Ficha de cada dibujo: una imagen completa y su fecha de archivo. -->
     <div class="modal fade" id="modalDibujo" tabindex="-1"

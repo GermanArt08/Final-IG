@@ -242,6 +242,11 @@ footer .list-unstyled li + li {
   background: #212529;
 }
 
+#ordenReciente,
+#ordenAntiguo {
+    transition: background-color 0.2s ease;
+}
+
 /* =========================================================
    10. Modales y accesibilidad
    ========================================================= */
