@@ -88,7 +88,8 @@
     "anio": 1994,
     "precio": 29000,
     "imagenes": [
-      "../img/cuadros/german-art/ga-007-foto-1.jpg"
+      "../img/cuadros/german-art/ga-007-foto-1.jpg",
+      "../img/cuadros/german-art/ga-007-foto-2.jpg"
     ],
     "categoria": "Más vendido",
     "activo": "Sí"

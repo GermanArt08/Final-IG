@@ -1,9 +1,9 @@
 document.addEventListener("DOMContentLoaded", function() {
 
     // Obtener los elementos principales del formulario.
-    const form = document.getElementById("formContacto");
+    const form = document.querySelector("#formContacto");
     // Abre un chat directo al WhatsApp de contacto.
-    const enlaceWhatsapp = document.getElementById("detalleWhatsapp");
+    const enlaceWhatsapp = document.querySelector("#detalleWhatsapp");
     const numeroWhatsApp = "5491153856084"; // Formato internacional, sin + ni espacios.
     if (enlaceWhatsapp) {
         const mensaje = "Hola, estaba mirando tu página y quería saber...";
@@ -16,8 +16,8 @@ document.addEventListener("DOMContentLoaded", function() {
         return;
     }
 
-    const contador = document.getElementById("contadorMensaje");
-    const estadoEnvio = document.getElementById("estado-envio");
+    const contador = document.querySelector("#contadorMensaje");
+    const estadoEnvio = document.querySelector("#estado-envio");
     const MAX = 500;
     const MIN = 20;
     const MAX_ARCHIVOS = 1;
@@ -31,28 +31,28 @@ document.addEventListener("DOMContentLoaded", function() {
     const camposArchivo = [
         {
             motivo: "encargo-cuadro",
-            contenedor: document.getElementById("campo-archivo-cuadro"),
+            contenedor: document.querySelector("#campo-archivo-cuadro"),
             input: form.elements.archivoCuadro,
             ayuda: "ayuda-archivo-cuadro",
             error: "error-archivo-cuadro"
         },
         {
             motivo: "encargo-prop",
-            contenedor: document.getElementById("campo-archivo-prop"),
+            contenedor: document.querySelector("#campo-archivo-prop"),
             input: form.elements.archivoProp,
             ayuda: "ayuda-archivo-prop",
             error: "error-archivo-prop"
         },
         {
             motivo: "cosplay",
-            contenedor: document.getElementById("campo-archivo-cosplay"),
+            contenedor: document.querySelector("#campo-archivo-cosplay"),
             input: form.elements.archivoCosplay,
             ayuda: "ayuda-archivo-cosplay",
             error: "error-archivo-cosplay"
         }
     ];
 
-    const campoTituloOtro = document.getElementById("campo-titulo-otro");
+    const campoTituloOtro = document.querySelector("#campo-titulo-otro");
     const inputTituloOtro = form.elements.tituloOtro;
 
     function mostrarEstado(mensaje, clase) {
@@ -65,7 +65,7 @@ document.addEventListener("DOMContentLoaded", function() {
 
     // Mostrar el error y marcar el control para lectores de pantalla.
     function mostrarError(input, idError, mensaje) {
-        const elementoError = document.getElementById(idError);
+        const elementoError = document.querySelector(`#${idError}`);
         elementoError.textContent = mensaje;
         input.classList.toggle("is-invalid", mensaje !== "");
 
@@ -86,7 +86,7 @@ document.addEventListener("DOMContentLoaded", function() {
             campo.contenedor.hidden = !mostrar;
             campo.input.disabled = !mostrar;
             campo.input.multiple = MAX_ARCHIVOS > 1;
-            document.getElementById(campo.ayuda).textContent =
+            document.querySelector(`#${campo.ayuda}`).textContent =
                 MAX_ARCHIVOS === 1
                     ? "Podés adjuntar un solo archivo de hasta 25 MB. Si necesitás enviar varios, unilos en un archivo .zip."
                     : "Podés adjuntar hasta " + MAX_ARCHIVOS + " archivos de hasta 25 MB cada uno. Si necesitás enviar más, unilos en un archivo .zip.";
