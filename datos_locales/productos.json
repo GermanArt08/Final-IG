@@ -7,8 +7,8 @@
     "anio": 1969,
     "precio": 26000,
     "imagenes": [
-      "../img/cuadros/german-art/ga-001-foto-1.jpg",
-      "../img/cuadros/german-art/ga-001-foto-2.jpg"
+      "img/cuadros/german-art/ga-001-foto-1.jpg",
+      "img/cuadros/german-art/ga-001-foto-2.jpg"
     ],
     "categoria": "",
     "activo": "Sí"
@@ -21,8 +21,8 @@
     "anio": 1977,
     "precio": 26000,
     "imagenes": [
-      "../img/cuadros/german-art/ga-002-foto-1.jpg",
-      "../img/cuadros/german-art/ga-002-foto-2.jpg"
+      "img/cuadros/german-art/ga-002-foto-1.jpg",
+      "img/cuadros/german-art/ga-002-foto-2.jpg"
     ],
     "categoria": "",
     "activo": "Sí"
@@ -35,8 +35,8 @@
     "anio": 1981,
     "precio": 26000,
     "imagenes": [
-      "../img/cuadros/german-art/ga-003-foto-1.jpg",
-      "../img/cuadros/german-art/ga-003-foto-2.jpg"
+      "img/cuadros/german-art/ga-003-foto-1.jpg",
+      "img/cuadros/german-art/ga-003-foto-2.jpg"
     ],
     "categoria": "Más vendido",
     "activo": "Sí"
@@ -49,8 +49,8 @@
     "anio": 1973,
     "precio": 29000,
     "imagenes": [
-      "../img/cuadros/german-art/ga-004-foto-1.jpg",
-      "../img/cuadros/german-art/ga-004-foto-2.jpg"
+      "img/cuadros/german-art/ga-004-foto-1.jpg",
+      "img/cuadros/german-art/ga-004-foto-2.jpg"
     ],
     "categoria": "Más vendido",
     "activo": "Sí"
@@ -74,8 +74,8 @@
     "anio": 1986,
     "precio": 29000,
     "imagenes": [
-      "../img/cuadros/german-art/ga-006-foto-1.jpg",
-      "../img/cuadros/german-art/ga-006-foto-2.jpg"
+      "img/cuadros/german-art/ga-006-foto-1.jpg",
+      "img/cuadros/german-art/ga-006-foto-2.jpg"
     ],
     "categoria": "",
     "activo": "Sí"
@@ -88,8 +88,8 @@
     "anio": 1994,
     "precio": 29000,
     "imagenes": [
-      "../img/cuadros/german-art/ga-007-foto-1.jpg",
-      "../img/cuadros/german-art/ga-007-foto-2.jpg"
+      "img/cuadros/german-art/ga-007-foto-1.jpg",
+      "img/cuadros/german-art/ga-007-foto-2.jpg"
     ],
     "categoria": "Más vendido",
     "activo": "Sí"
@@ -102,8 +102,8 @@
     "anio": 2015,
     "precio": 26000,
     "imagenes": [
-      "../img/cuadros/german-art/ga-008-foto-1.jpg",
-      "../img/cuadros/german-art/ga-008-foto-2.jpg"
+      "img/cuadros/german-art/ga-008-foto-1.jpg",
+      "img/cuadros/german-art/ga-008-foto-2.jpg"
     ],
     "categoria": "",
     "activo": "Sí"
@@ -116,8 +116,8 @@
     "anio": 2005,
     "precio": 29000,
     "imagenes": [
-      "../img/cuadros/german-art/ga-009-foto-1.jpg",
-      "../img/cuadros/german-art/ga-009-foto-2.jpg"
+      "img/cuadros/german-art/ga-009-foto-1.jpg",
+      "img/cuadros/german-art/ga-009-foto-2.jpg"
     ],
     "categoria": "Más vendido",
     "activo": "Sí"
@@ -130,8 +130,8 @@
     "anio": 2013,
     "precio": 31000,
     "imagenes": [
-      "../img/cuadros/german-art/ga-010-foto-1.jpg",
-      "../img/cuadros/german-art/ga-010-foto-2.jpg"
+      "img/cuadros/german-art/ga-010-foto-1.jpg",
+      "img/cuadros/german-art/ga-010-foto-2.jpg"
     ],
     "categoria": "Más vendido",
     "activo": "Sí"
@@ -155,8 +155,8 @@
     "anio": 1984,
     "precio": 26000,
     "imagenes": [
-      "../img/cuadros/german-art/ga-012-foto-1.jpg",
-      "../img/cuadros/german-art/ga-012-foto-2.jpg"
+      "img/cuadros/german-art/ga-012-foto-1.jpg",
+      "img/cuadros/german-art/ga-012-foto-2.jpg"
     ],
     "categoria": "",
     "activo": "Sí"
@@ -169,8 +169,8 @@
     "anio": 1979,
     "precio": 26000,
     "imagenes": [
-      "../img/cuadros/german-art/ga-013-foto-1.jpg",
-      "../img/cuadros/german-art/ga-013-foto-2.jpg"
+      "img/cuadros/german-art/ga-013-foto-1.jpg",
+      "img/cuadros/german-art/ga-013-foto-2.jpg"
     ],
     "categoria": "",
     "activo": "Sí"
@@ -183,8 +183,8 @@
     "anio": 1984,
     "precio": 29000,
     "imagenes": [
-      "../img/cuadros/german-art/ga-014-foto-1.jpg",
-      "../img/cuadros/german-art/ga-014-foto-2.jpg"
+      "img/cuadros/german-art/ga-014-foto-1.jpg",
+      "img/cuadros/german-art/ga-014-foto-2.jpg"
     ],
     "categoria": "",
     "activo": "Sí"
@@ -197,8 +197,8 @@
     "anio": 1984,
     "precio": 26000,
     "imagenes": [
-      "../img/cuadros/german-art/ga-015-foto-1.jpg",
-      "../img/cuadros/german-art/ga-015-foto-2.jpg"
+      "img/cuadros/german-art/ga-015-foto-1.jpg",
+      "img/cuadros/german-art/ga-015-foto-2.jpg"
     ],
     "categoria": "Más vendido",
     "activo": "Sí"
@@ -233,8 +233,8 @@
     "anio": 1988,
     "precio": 29000,
     "imagenes": [
-      "../img/cuadros/german-art/ga-018-foto-1.jpg",
-      "../img/cuadros/german-art/ga-018-foto-2.jpg"
+      "img/cuadros/german-art/ga-018-foto-1.jpg",
+      "img/cuadros/german-art/ga-018-foto-2.jpg"
     ],
     "categoria": "Más vendido",
     "activo": "Sí"
@@ -247,8 +247,8 @@
     "anio": 1986,
     "precio": 26000,
     "imagenes": [
-      "../img/cuadros/german-art/ga-019-foto-1.jpg",
-      "../img/cuadros/german-art/ga-019-foto-2.jpg"
+      "img/cuadros/german-art/ga-019-foto-1.jpg",
+      "img/cuadros/german-art/ga-019-foto-2.jpg"
     ],
     "categoria": "",
     "activo": "Sí"
@@ -261,8 +261,8 @@
     "anio": 1990,
     "precio": 26000,
     "imagenes": [
-      "../img/cuadros/german-art/ga-020-foto-1.jpg",
-      "../img/cuadros/german-art/ga-020-foto-2.jpg"
+      "img/cuadros/german-art/ga-020-foto-1.jpg",
+      "img/cuadros/german-art/ga-020-foto-2.jpg"
     ],
     "categoria": "",
     "activo": "Sí"
@@ -275,8 +275,8 @@
     "anio": 1969,
     "precio": 29000,
     "imagenes": [
-      "../img/cuadros/german-art/ga-021-foto-1.jpg",
-      "../img/cuadros/german-art/ga-021-foto-2.jpg"
+      "img/cuadros/german-art/ga-021-foto-1.jpg",
+      "img/cuadros/german-art/ga-021-foto-2.jpg"
     ],
     "categoria": "Más vendido",
     "activo": "Sí"
@@ -289,8 +289,8 @@
     "anio": 1986,
     "precio": 29000,
     "imagenes": [
-      "../img/cuadros/german-art/ga-022-foto-1.jpg",
-      "../img/cuadros/german-art/ga-022-foto-2.jpg"
+      "img/cuadros/german-art/ga-022-foto-1.jpg",
+      "img/cuadros/german-art/ga-022-foto-2.jpg"
     ],
     "categoria": "Más vendido",
     "activo": "Sí"
@@ -314,8 +314,8 @@
     "anio": 1983,
     "precio": 26000,
     "imagenes": [
-      "../img/cuadros/german-art/ga-024-foto-1.jpg",
-      "../img/cuadros/german-art/ga-024-foto-2.jpg"
+      "img/cuadros/german-art/ga-024-foto-1.jpg",
+      "img/cuadros/german-art/ga-024-foto-2.jpg"
     ],
     "categoria": "Más vendido",
     "activo": "Sí"
@@ -328,8 +328,8 @@
     "anio": 1978,
     "precio": 26000,
     "imagenes": [
-      "../img/cuadros/german-art/ga-025-foto-1.jpg",
-      "../img/cuadros/german-art/ga-025-foto-2.jpg"
+      "img/cuadros/german-art/ga-025-foto-1.jpg",
+      "img/cuadros/german-art/ga-025-foto-2.jpg"
     ],
     "categoria": "",
     "activo": "Sí"
@@ -342,8 +342,8 @@
     "anio": 2000,
     "precio": 29000,
     "imagenes": [
-      "../img/cuadros/german-art/ga-026-foto-1.jpg",
-      "../img/cuadros/german-art/ga-026-foto-2.jpg"
+      "img/cuadros/german-art/ga-026-foto-1.jpg",
+      "img/cuadros/german-art/ga-026-foto-2.jpg"
     ],
     "categoria": "",
     "activo": "Sí"
@@ -444,8 +444,8 @@
     "anio": 0,
     "precio": 26000,
     "imagenes": [
-      "../img/cuadros/german-art/ga-035-foto-1.jpg",
-      "../img/cuadros/german-art/ga-035-foto-2.jpg"
+      "img/cuadros/german-art/ga-035-foto-1.jpg",
+      "img/cuadros/german-art/ga-035-foto-2.jpg"
     ],
     "categoria": "",
     "activo": "Sí"
@@ -458,8 +458,8 @@
     "anio": 0,
     "precio": 26000,
     "imagenes": [
-      "../img/cuadros/german-art/ga-036-foto-1.jpg",
-      "../img/cuadros/german-art/ga-036-foto-2.jpg"
+      "img/cuadros/german-art/ga-036-foto-1.jpg",
+      "img/cuadros/german-art/ga-036-foto-2.jpg"
     ],
     "categoria": "Más vendido",
     "activo": "Sí"
@@ -472,8 +472,8 @@
     "anio": 0,
     "precio": 26000,
     "imagenes": [
-      "../img/cuadros/german-art/ga-037-foto-1.jpg",
-      "../img/cuadros/german-art/ga-037-foto-2.jpg"
+      "img/cuadros/german-art/ga-037-foto-1.jpg",
+      "img/cuadros/german-art/ga-037-foto-2.jpg"
     ],
     "categoria": "",
     "activo": "Sí"
@@ -486,8 +486,8 @@
     "anio": 0,
     "precio": 26000,
     "imagenes": [
-      "../img/cuadros/german-art/ga-038-foto-1.jpg",
-      "../img/cuadros/german-art/ga-038-foto-2.jpg"
+      "img/cuadros/german-art/ga-038-foto-1.jpg",
+      "img/cuadros/german-art/ga-038-foto-2.jpg"
     ],
     "categoria": "",
     "activo": "Sí"
@@ -511,8 +511,8 @@
     "anio": 1985,
     "precio": 29000,
     "imagenes": [
-      "../img/cuadros/german-art/ga-040-foto-1.jpg",
-      "../img/cuadros/german-art/ga-040-foto-2.jpg"
+      "img/cuadros/german-art/ga-040-foto-1.jpg",
+      "img/cuadros/german-art/ga-040-foto-2.jpg"
     ],
     "categoria": "Más vendido",
     "activo": "Sí"
@@ -525,8 +525,8 @@
     "anio": 1989,
     "precio": 29000,
     "imagenes": [
-      "../img/cuadros/german-art/ga-041-foto-1.jpg",
-      "../img/cuadros/german-art/ga-041-foto-2.jpg"
+      "img/cuadros/german-art/ga-041-foto-1.jpg",
+      "img/cuadros/german-art/ga-041-foto-2.jpg"
     ],
     "categoria": "",
     "activo": "Sí"
@@ -539,8 +539,8 @@
     "anio": 1990,
     "precio": 31000,
     "imagenes": [
-      "../img/cuadros/german-art/ga-042-foto-1.jpg",
-      "../img/cuadros/german-art/ga-042-foto-2.jpg"
+      "img/cuadros/german-art/ga-042-foto-1.jpg",
+      "img/cuadros/german-art/ga-042-foto-2.jpg"
     ],
     "categoria": "Más vendido",
     "activo": "Sí"
