@@ -4,7 +4,7 @@ let categoriaElegida = "__todos";
 let paginaActual = 1;
 
 const productosPorPagina = 25;
-const rutaImagenAlternativa = "../img/cuadros/german-art/sin-imagen.jpg";
+const rutaImagenAlternativa = "img/cuadros/german-art/sin-imagen.jpg";
 
 const grilla = document.querySelector("#productos");
 const estado = document.querySelector("#estado-productos");
@@ -59,7 +59,7 @@ function esMasVendido(producto) {
 // Carga el JSON publicado por el conversor.
 async function cargarCatalogo() {
   try {
-    const respuesta = await fetch("../datos_locales/productos.json");
+    const respuesta = await fetch("datos_locales/productos.json");
 
     if (!respuesta.ok) {
       throw new Error(`No se pudo cargar el catálogo (${respuesta.status}).`);

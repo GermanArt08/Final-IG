@@ -23,7 +23,7 @@ const productos = filas
     // relativas a shop/index.html, por eso se resuelven desde la carpeta shop.
     const imagenes = [fila.imagen_1, fila.imagen_2]
       .filter(Boolean)
-      .filter((ruta) => fs.existsSync(path.resolve(__dirname, "shop", ruta)));
+      .filter((ruta) => fs.existsSync(path.resolve(__dirname, ruta)));
 
     return {
       id: String(fila.id),
